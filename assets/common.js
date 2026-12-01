@@ -286,6 +286,23 @@
     }, true);
   }
 
+  /* ---------- GA4 브리지 (v6.5.3) ----------
+     hub:track 이벤트를 GA4 이벤트로 넘긴다. gtag.js가 없거나 차단됐으면 아무 것도 하지 않는다.
+     보내는 값은 hubTrack이 이미 걸러 둔 비식별 정보(page·calc·href·label·utm)뿐이다. */
+  function initGaBridge() {
+    document.addEventListener('hub:track', function (e) {
+      if (typeof window.gtag !== 'function') return;
+      var d = (e && e.detail) || {};
+      if (!d.name) return;
+      var data = d.data || {};
+      var payload = { page_id: pageId() };
+      ['calc', 'href', 'label', 'utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) {
+        if (typeof data[k] === 'string' && data[k]) payload[k] = data[k].slice(0, 100);
+      });
+      window.gtag('event', d.name, payload);
+    });
+  }
+
   /* ---------- 초기화 ---------- */
   document.addEventListener('DOMContentLoaded', function () {
     initNav();
@@ -294,6 +311,7 @@
     bindMoneyInputs(document);
     initCopyButtons();
     initUtm();
+    initGaBridge();
     initTrack();
   });
 

@@ -890,3 +890,31 @@ select { appearance: none; background-image: none; padding-right: 34px; }
   body { background: #fff; }
   .card { box-shadow: none; border-color: #ccc; }
 }
+
+/* ---------- 12월 결산 시즌 밴드 (v6.5.3) ---------- */
+.dec-band { border-left: 4px solid var(--brand); }
+.dec-band .section-head { margin-bottom: 10px; }
+.dec-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.dec-list li {
+  background: var(--brand-soft);
+  border: 1px solid #d3e0ff;
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+.dec-list a {
+  display: inline-block;
+  font-weight: 700;
+  color: var(--brand-deep);
+  margin-bottom: 3px;
+}
+.dec-list span { display: block; font-size: .8125rem; line-height: 1.5; color: var(--ink-soft); }
+@media (max-width: 520px) {
+  .dec-list { grid-template-columns: 1fr; }
+}
