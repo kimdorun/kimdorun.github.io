@@ -32,7 +32,7 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=6.5.5">
 <!-- ADSENSE: 승인 후 주석 해제 + 게시자 ID 교체
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 -->
@@ -293,6 +293,7 @@
           </div>
         </div>
       </div>
+      <p class="ev-jump"><a href="#evidence">계산 근거 보기</a> — 공식·요율·출처를 한눈에</p>
       <div class="ad-slot" aria-hidden="true">광고 영역 (AdSense 승인 후 표시)</div>
     </div>
   </section>
@@ -300,9 +301,19 @@
   <section class="content">
     <div class="wrap wrap-narrow">
       <article class="card card-pad">
-        <section class="ev" aria-labelledby="ev-title">
+        <section class="ev" id="evidence" aria-labelledby="ev-title">
           <h2 id="ev-title">이 계산기의 근거 — 2026년 12월 기준</h2>
           <p class="ev-lede">어떤 공식과 요율로 계산했는지 먼저 밝혀 둡니다. 같은 내용을 아래 본문에서 표와 예시로 더 자세히 설명합니다.</p>
+          <table class="ev-summary">
+            <caption>한눈에 보기 — 2026년 12월 3일 확인</caption>
+            <tbody>
+              <tr><th scope="row">계산 공식</th><td>예상 요금 = 사용량 × 단가 + 기본료 · 1인당 부담 = 예상 요금 ÷ 인원</td></tr>
+              <tr><th scope="row">핵심 기준</th><td>도시가스 m³당 800~1,000원대 · 주택용 전기 200kWh·400kWh 누진</td></tr>
+              <tr><th scope="row">예시 결과</th><td>도시가스 60m³ → 55,100원, 사용량 10% 절감 시 5,400원 감소</td></tr>
+              <tr><th scope="row">출처</th><td>한국가스공사 · 한전 사이버지점 · K-apt</td></tr>
+              <tr><th scope="row">기준일</th><td>2026-12-03</td></tr>
+            </tbody>
+          </table>
           <ol class="ev-list">
             <li class="ev-item">
               <span class="ev-num" aria-hidden="true">①</span>
@@ -440,6 +451,7 @@
           <li><a href="severance.html">퇴직금·실업급여</a></li>
           <li><a href="housing.html">전세 vs 월세 비교</a></li>
           <li><a href="guide-jeonse-vs-wolse.html">전세 vs 월세 손익분기 가이드</a></li>
+          <li><a href="loan.html">대출 이자 비교</a></li>
           <li><a href="index.html">전체 계산기 보기</a></li>
         </ul>
       </article>
@@ -478,6 +490,7 @@
           <li><a href="guide-jeonse-vs-wolse.html">가이드: 전세 vs 월세</a></li>
           <li><a href="guide-yearend-tax-2026.html">가이드: 월세 세액공제 108만원</a></li>
           <li><a href="guide-loan-dsr-2026.html">가이드: 스트레스 DSR·상환방식·대환</a></li>
+          <li><a href="guide-health-insurance-2026.html">가이드: 건강보험료·피부양자</a></li>
           <li><a href="about.html">사이트 소개</a></li>
           <li><a href="contact.html">문의·피드백</a></li>
           <li><a href="privacy.html">개인정보처리방침</a></li>
@@ -492,9 +505,10 @@
   </div>
 </footer>
 
-<script src="assets/calc-core.js"></script>
-<script src="assets/common.js"></script>
+<script src="assets/calc-core.js?v=6.5.5" defer></script>
+<script src="assets/common.js?v=6.5.5" defer></script>
 <script>
+document.addEventListener('DOMContentLoaded', function () {
 (function () {
   'use strict';
 
@@ -685,6 +699,7 @@
   calcHeat();
   calcDutch();
 })();
+});
 </script>
 </body>
 </html>

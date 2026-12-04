@@ -34,7 +34,7 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=6.5.5">
 <!-- ADSENSE: 승인 후 주석 해제 + 게시자 ID 교체
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 -->
@@ -262,6 +262,7 @@
           </div>
         </div>
       </div>
+      <p class="ev-jump"><a href="#evidence">계산 근거 보기</a> — 공식·요율·출처를 한눈에</p>
       <div class="ad-slot" aria-hidden="true">광고 영역 (AdSense 승인 후 표시)</div>
     </div>
   </section>
@@ -269,9 +270,19 @@
   <section class="content">
     <div class="wrap wrap-narrow">
       <article class="card card-pad">
-        <section class="ev" aria-labelledby="ev-title">
+        <section class="ev" id="evidence" aria-labelledby="ev-title">
           <h2 id="ev-title">이 계산기의 근거 — 2026년 12월 기준</h2>
           <p class="ev-lede">어떤 공식과 요율로 계산했는지 먼저 밝혀 둡니다. 같은 내용을 아래 본문에서 표와 예시로 더 자세히 설명합니다.</p>
+          <table class="ev-summary">
+            <caption>한눈에 보기 — 2026년 12월 3일 확인</caption>
+            <tbody>
+              <tr><th scope="row">계산 공식</th><td>공제대상금액 = 신용 15% + 체크·현금 30% + 전통시장·대중교통 40% (총급여 25% 초과분)</td></tr>
+              <tr><th scope="row">핵심 한도</th><td>기본 300만(총급여 7천만원 이하)·250만 · 전통시장 300만 · 대중교통 200만 · 자녀 1명당 50만</td></tr>
+              <tr><th scope="row">예시 결과</th><td>총급여 5,000만원·4분기 450만원 체크 전환 → 소득공제 675,000원, 절세 약 111,000원</td></tr>
+              <tr><th scope="row">출처</th><td>국세청 홈택스 · 국세청 (소득세법·조세특례제한법)</td></tr>
+              <tr><th scope="row">기준일</th><td>2026-12-03 (2026년 귀속)</td></tr>
+            </tbody>
+          </table>
           <ol class="ev-list">
             <li class="ev-item">
               <span class="ev-num" aria-hidden="true">①</span>
@@ -335,6 +346,33 @@
         <p>2번이 실전에서 가장 중요한 부분입니다. 최저사용금액을 채울 때 공제율이 낮은 신용카드 사용분이 먼저 깎이기 때문에,
         <strong>연초에는 혜택이 좋은 신용카드로 문턱을 채우고, 문턱을 넘긴 뒤에는 체크카드로 바꾸는 것</strong>이 유리합니다.
         반대로 이미 신용카드로 문턱을 한참 넘겼다면 12월에 체크카드를 써도 남은 금액 전체가 30% 공제 대상이 됩니다.</p>
+        <figure class="diagram" aria-labelledby="fig-yearend">
+          <figcaption id="fig-yearend"><strong>카드 소득공제는 3단 구조입니다</strong>
+          총급여 25%를 넘긴 금액에만 결제수단별 공제율이 붙고, 마지막에 한도가 잘라 냅니다.</figcaption>
+          <div class="flow" role="img" aria-label="1단계 총급여의 25퍼센트 문턱, 2단계 초과분에 신용카드 15퍼센트 체크카드 30퍼센트 전통시장 대중교통 40퍼센트, 3단계 기본한도 300만원 또는 250만원">
+            <div class="flow-box">
+              <span class="flow-k">① 문턱</span>
+              <strong>총급여 × 25%</strong>
+              <p>이 금액까지는 어떤 카드로 써도 공제 0원</p>
+            </div>
+            <div class="flow-box">
+              <span class="flow-k">② 초과분 × 공제율</span>
+              <div class="vbars">
+                <div class="vbar"><span class="bar" style="height:37.5%"></span><span class="lab">신용 15%</span></div>
+                <div class="vbar"><span class="bar" style="height:75%"></span><span class="lab">체크·현금 30%</span></div>
+                <div class="vbar"><span class="bar" style="height:100%"></span><span class="lab">전통시장·대중교통 40%</span></div>
+              </div>
+            </div>
+            <div class="flow-box">
+              <span class="flow-k">③ 한도</span>
+              <strong>300만 / 250만</strong>
+              <p>총급여 7천만원 이하 / 초과. 전통시장 300만·대중교통 200만·자녀 1명당 50만 추가</p>
+            </div>
+          </div>
+          <p class="diagram-note">그래서 순서가 정해집니다. 연초에는 신용카드로 문턱을 채우고, 넘긴 뒤에는 체크카드로
+          바꾸는 조합이 같은 지출에서 공제를 가장 크게 만듭니다.</p>
+        </figure>
+
         <div class="table-scroll">
           <table class="data-table">
             <caption>결제수단별 소득공제율과 2026년 기본한도</caption>
@@ -476,6 +514,7 @@
           <li><a href="guide-yearend-tax-2026.html">월세 세액공제 108만원 가이드</a></li>
           <li><a href="guide-salary-2026.html">2026년 월급 명세서 해부 가이드</a></li>
           <li><a href="loan.html">대출·스트레스 DSR</a></li>
+          <li><a href="health-insurance.html">건강보험료·피부양자 점검</a></li>
           <li><a href="index.html">전체 계산기 보기</a></li>
         </ul>
       </article>
@@ -514,6 +553,7 @@
           <li><a href="guide-jeonse-vs-wolse.html">가이드: 전세 vs 월세</a></li>
           <li><a href="guide-yearend-tax-2026.html">가이드: 월세 세액공제 108만원</a></li>
           <li><a href="guide-loan-dsr-2026.html">가이드: 스트레스 DSR·상환방식·대환</a></li>
+          <li><a href="guide-health-insurance-2026.html">가이드: 건강보험료·피부양자</a></li>
           <li><a href="about.html">사이트 소개</a></li>
           <li><a href="contact.html">문의·피드백</a></li>
           <li><a href="privacy.html">개인정보처리방침</a></li>
@@ -528,9 +568,10 @@
   </div>
 </footer>
 
-<script src="assets/yearend-core.js"></script>
-<script src="assets/common.js"></script>
+<script src="assets/yearend-core.js?v=6.5.5" defer></script>
+<script src="assets/common.js?v=6.5.5" defer></script>
 <script>
+document.addEventListener('DOMContentLoaded', function () {
 (function () {
   'use strict';
   var form = document.getElementById('yearend-form');
@@ -610,6 +651,7 @@
 
   calculate();
 })();
+});
 </script>
 </body>
 </html>

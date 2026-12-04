@@ -32,7 +32,7 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=6.5.5">
 <!-- ADSENSE: 승인 후 주석 해제 + 게시자 ID 교체
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 -->
@@ -205,6 +205,7 @@
           </div>
         </div>
       </div>
+      <p class="ev-jump"><a href="#evidence">계산 근거 보기</a> — 공식·요율·출처를 한눈에</p>
       <div class="ad-slot" aria-hidden="true">광고 영역 (AdSense 승인 후 표시)</div>
     </div>
   </section>
@@ -212,9 +213,19 @@
   <section class="content">
     <div class="wrap wrap-narrow">
       <article class="card card-pad">
-        <section class="ev" aria-labelledby="ev-title">
+        <section class="ev" id="evidence" aria-labelledby="ev-title">
           <h2 id="ev-title">이 계산기의 근거 — 2026년 12월 기준</h2>
           <p class="ev-lede">어떤 공식과 요율로 계산했는지 먼저 밝혀 둡니다. 같은 내용을 아래 본문에서 표와 예시로 더 자세히 설명합니다.</p>
+          <table class="ev-summary">
+            <caption>한눈에 보기 — 2026년 12월 3일 확인</caption>
+            <tbody>
+              <tr><th scope="row">계산 공식</th><td>실수령액 = 세전 월급 − (4대보험 + 소득세 + 지방소득세)</td></tr>
+              <tr><th scope="row">핵심 요율</th><td>국민연금 4.75% · 건강보험 3.595% · 장기요양 13.14% · 고용보험 0.9%</td></tr>
+              <tr><th scope="row">예시 결과</th><td>월 300만원·식대 20만원 → 4대보험 272,080원, 실수령액 2,632,880원</td></tr>
+              <tr><th scope="row">출처</th><td>국민연금공단 · 국민건강보험공단 · 국세청 · 고용노동부</td></tr>
+              <tr><th scope="row">기준일</th><td>2026-12-03 (2026년 귀속 요율)</td></tr>
+            </tbody>
+          </table>
           <ol class="ev-list">
             <li class="ev-item">
               <span class="ev-num" aria-hidden="true">①</span>
@@ -284,25 +295,68 @@
         </div>
         <p>2026년에는 국민연금이 27년 만에 9%에서 9.5%로 오르고, 건강보험과 장기요양보험도 함께 인상되었습니다. 월 급여 300만원(비과세 없음) 기준 4대보험료는 291,520원으로, 국민연금 142,500원 · 건강보험 107,850원 · 장기요양 14,170원 · 고용보험 27,000원입니다. 2025년 요율로 계산한 약 28만 2천원대보다 월 1만원 안팎 늘어난 금액입니다.</p>
 
-        <h2>월급별 실수령액 예시</h2>
-        <p>비과세 식대 월 20만원, 부양가족 1명(본인) 기준으로 계산한 예시입니다. 같은 연봉이라도 식대 규모와 부양가족 수에 따라 결과가 달라집니다.</p>
+        <figure class="diagram" aria-labelledby="fig-salary">
+          <figcaption id="fig-salary"><strong>월 300만원(비과세 식대 20만원) 기준 4대보험 272,080원의 구성</strong>
+          국민연금이 절반 가까이 차지하고, 건강보험에 장기요양을 더하면 41.9%입니다.</figcaption>
+          <div class="stack" role="img" aria-label="4대보험 구성: 국민연금 133,000원 48.9%, 건강보험 100,660원 37.0%, 장기요양 13,220원 4.9%, 고용보험 25,200원 9.3%">
+            <span class="s1" style="width:48.9%"></span><span class="s2" style="width:37.0%"></span><span class="s3" style="width:4.9%"></span><span class="s4" style="width:9.3%"></span>
+          </div>
+          <ul class="diagram-legend">
+            <li><i class="s1"></i>국민연금 133,000원 (48.9%)</li>
+            <li><i class="s2"></i>건강보험 100,660원 (37.0%)</li>
+            <li><i class="s3"></i>장기요양 13,220원 (4.9%)</li>
+            <li><i class="s4"></i>고용보험 25,200원 (9.3%)</li>
+          </ul>
+          <p class="diagram-note">공제 합계 367,120원(4대보험 272,080 + 소득세·지방세 95,040) 중 4대보험이 74.1%입니다.
+          월급이 659만원을 넘으면 국민연금 몫은 313,025원에서 더 늘지 않습니다.</p>
+        </figure>
+
+        <h2>연봉 구간별 실수령액 예시 (2,400만~1억)</h2>
+        <p>비과세 식대 월 20만원, 부양가족 1명(본인) 기준으로 계산한 예시입니다. 같은 연봉이라도 식대 규모와
+        부양가족 수에 따라 결과가 달라지므로, 표는 2026년 요율로 이 계산기를 돌려 얻은 값을 그대로 옮겼습니다.</p>
         <div class="table-scroll">
           <table class="data-table">
-            <caption>2026년 월급별 4대보험·소득세·실수령액 (단위: 원)</caption>
+            <caption>2026년 연봉 구간별 4대보험·소득세·실수령액 (단위: 원)</caption>
             <thead>
-              <tr><th scope="col">세전 월급</th><th scope="col" class="num">4대보험</th><th scope="col" class="num">소득세+지방세</th><th scope="col" class="num">실수령액</th><th scope="col" class="num">공제율</th></tr>
+              <tr><th scope="col">세전 연봉</th><th scope="col" class="num">월 실수령액</th><th scope="col" class="num">4대보험</th><th scope="col" class="num">소득세+지방세</th><th scope="col" class="num">공제율</th></tr>
             </thead>
             <tbody>
-              <tr><td class="num">2,500,000</td><td class="num">223,490</td><td class="num">43,290</td><td class="num">2,233,220</td><td class="num">10.7%</td></tr>
-              <tr><td class="num">3,000,000</td><td class="num">272,080</td><td class="num">95,040</td><td class="num">2,632,880</td><td class="num">12.2%</td></tr>
-              <tr><td class="num">3,500,000</td><td class="num">320,660</td><td class="num">165,640</td><td class="num">3,013,700</td><td class="num">13.9%</td></tr>
-              <tr><td class="num">4,000,000</td><td class="num">369,260</td><td class="num">235,180</td><td class="num">3,395,560</td><td class="num">15.1%</td></tr>
-              <tr><td class="num">5,000,000</td><td class="num">466,430</td><td class="num">384,080</td><td class="num">4,149,490</td><td class="num">17.0%</td></tr>
-              <tr><td class="num">7,000,000</td><td class="num">650,805</td><td class="num">801,460</td><td class="num">5,547,735</td><td class="num">20.7%</td></tr>
+              <tr><td class="num">24,000,000</td><td class="num">1,798,900</td><td class="num">174,910</td><td class="num">26,190</td><td class="num">10.1%</td></tr>
+              <tr><td class="num">30,000,000</td><td class="num">2,233,220</td><td class="num">223,490</td><td class="num">43,290</td><td class="num">10.7%</td></tr>
+              <tr class="is-highlight"><td class="num">36,000,000</td><td class="num">2,632,880</td><td class="num">272,080</td><td class="num">95,040</td><td class="num">12.2%</td></tr>
+              <tr><td class="num">42,000,000</td><td class="num">3,013,700</td><td class="num">320,660</td><td class="num">165,640</td><td class="num">13.9%</td></tr>
+              <tr><td class="num">48,000,000</td><td class="num">3,395,560</td><td class="num">369,260</td><td class="num">235,180</td><td class="num">15.1%</td></tr>
+              <tr><td class="num">54,000,000</td><td class="num">3,772,540</td><td class="num">417,840</td><td class="num">309,620</td><td class="num">16.2%</td></tr>
+              <tr><td class="num">60,000,000</td><td class="num">4,149,490</td><td class="num">466,430</td><td class="num">384,080</td><td class="num">17.0%</td></tr>
+              <tr><td class="num">70,000,000</td><td class="num">4,777,770</td><td class="num">547,393</td><td class="num">508,170</td><td class="num">18.1%</td></tr>
+              <tr><td class="num">84,000,000</td><td class="num">5,547,735</td><td class="num">650,805</td><td class="num">801,460</td><td class="num">20.7%</td></tr>
+              <tr><td class="num">100,000,000</td><td class="num">6,480,438</td><td class="num">717,035</td><td class="num">1,135,860</td><td class="num">22.2%</td></tr>
             </tbody>
           </table>
         </div>
-        <p>표에서 볼 수 있듯 월급이 높아질수록 공제율도 올라갑니다. 4대보험은 요율이 고정되어 있지만 소득세는 누진세율 구조라, 월급이 100만원 늘어도 통장에 들어오는 돈은 그보다 적게 늘어납니다. 연봉 협상이나 이직을 앞두고 있다면 "세전 인상액"이 아니라 "실수령 인상액"으로 비교해야 합니다.</p>
+        <p class="guide-table-note">월 세전 금액은 연봉을 12로 나눈 값이고(예: 연봉 7,000만원 → 월 5,833,333원),
+        실제 지급액은 회사 지급 일정에 따라 달라집니다. 소득세는 연말정산에 가까운 추정치입니다.</p>
+        <h3>부양가족이 늘면 달라지는 금액 (연봉 4,000만원 기준)</h3>
+        <p>부양가족은 소득세만 줄이고 4대보험료는 거의 바꾸지 않습니다. 아래 표에서 4대보험이 세 줄 모두 같은 이유입니다.</p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption>부양가족 수별 소득세·실수령액 (연봉 4,000만원, 식대 20만원)</caption>
+            <thead>
+              <tr><th scope="col">부양가족</th><th scope="col" class="num">4대보험</th><th scope="col" class="num">소득세+지방세</th><th scope="col" class="num">월 실수령액</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">본인 포함 1명</th><td class="num">304,473</td><td class="num">142,120</td><td class="num">2,886,740</td></tr>
+              <tr><th scope="row">본인 포함 2명</th><td class="num">304,473</td><td class="num">121,490</td><td class="num">2,907,370</td></tr>
+              <tr><th scope="row">본인 포함 3명</th><td class="num">304,473</td><td class="num">100,870</td><td class="num">2,927,990</td></tr>
+            </tbody>
+          </table>
+        </div>
+                <p>표에서 눈에 띄는 구간이 두 곳입니다. 연봉 6,000만원(월 500만원)에서 공제율이 17%를 넘고,
+        월 과세 급여가 659만원(연봉 약 7,908만원)을 넘으면 국민연금은 313,025원으로 고정됩니다. 그런데도
+        4대보험은 연봉 7,000만원의 547,393원에서 8,400만원의 650,805원으로 계속 늘어나는데,
+        건강보험·장기요양·고용보험이 상한 없이 보수에 붙기 때문입니다. 국민연금에만 상한이 있다는 점이
+        이 표에서 가장 헷갈리는 부분입니다.</p>
+<p>표에서 볼 수 있듯 월급이 높아질수록 공제율도 올라갑니다. 4대보험은 요율이 고정되어 있지만 소득세는 누진세율 구조라, 월급이 100만원 늘어도 통장에 들어오는 돈은 그보다 적게 늘어납니다. 연봉 협상이나 이직을 앞두고 있다면 "세전 인상액"이 아니라 "실수령 인상액"으로 비교해야 합니다.</p>
 
         <h2>실수령액을 조금이라도 늘리는 확인 사항</h2>
         <ul>
@@ -367,6 +421,8 @@
           <li><a href="severance.html">퇴직금·실업급여 계산</a></li>
           <li><a href="housing.html">전세 vs 월세 비교</a></li>
           <li><a href="living.html">자취 난방비 예측</a></li>
+          <li><a href="yearend-tax.html">연말정산 미리보기</a></li>
+          <li><a href="wage.html">시급·주휴수당 계산</a></li>
           <li><a href="index.html">전체 계산기 보기</a></li>
         </ul>
       </article>
@@ -405,6 +461,7 @@
           <li><a href="guide-jeonse-vs-wolse.html">가이드: 전세 vs 월세</a></li>
           <li><a href="guide-yearend-tax-2026.html">가이드: 월세 세액공제 108만원</a></li>
           <li><a href="guide-loan-dsr-2026.html">가이드: 스트레스 DSR·상환방식·대환</a></li>
+          <li><a href="guide-health-insurance-2026.html">가이드: 건강보험료·피부양자</a></li>
           <li><a href="about.html">사이트 소개</a></li>
           <li><a href="contact.html">문의·피드백</a></li>
           <li><a href="privacy.html">개인정보처리방침</a></li>
@@ -419,9 +476,10 @@
   </div>
 </footer>
 
-<script src="assets/calc-core.js"></script>
-<script src="assets/common.js"></script>
+<script src="assets/calc-core.js?v=6.5.5" defer></script>
+<script src="assets/common.js?v=6.5.5" defer></script>
 <script>
+document.addEventListener('DOMContentLoaded', function () {
 (function () {
   'use strict';
   var amountEl = document.getElementById('amount');
@@ -516,6 +574,7 @@
 
   calculate();
 })();
+});
 </script>
 </body>
 </html>

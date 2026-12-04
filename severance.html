@@ -32,7 +32,7 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=6.5.5">
 <!-- ADSENSE: 승인 후 주석 해제 + 게시자 ID 교체
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 -->
@@ -345,6 +345,7 @@
           <div class="notice info">연차수당은 근로기준법상 임금에 해당합니다. 퇴직 전 미사용 연차는 퇴직금 산정의 평균임금에도 포함됩니다.</div>
         </div>
       </div>
+      <p class="ev-jump"><a href="#evidence">계산 근거 보기</a> — 공식·요율·출처를 한눈에</p>
       <div class="ad-slot" aria-hidden="true">광고 영역 (AdSense 승인 후 표시)</div>
     </div>
   </section>
@@ -352,9 +353,19 @@
   <section class="content">
     <div class="wrap wrap-narrow">
       <article class="card card-pad">
-        <section class="ev" aria-labelledby="ev-title">
+        <section class="ev" id="evidence" aria-labelledby="ev-title">
           <h2 id="ev-title">이 계산기의 근거 — 2026년 12월 기준</h2>
           <p class="ev-lede">어떤 공식과 요율로 계산했는지 먼저 밝혀 둡니다. 같은 내용을 아래 본문에서 표와 예시로 더 자세히 설명합니다.</p>
+          <table class="ev-summary">
+            <caption>한눈에 보기 — 2026년 12월 3일 확인</caption>
+            <tbody>
+              <tr><th scope="row">계산 공식</th><td>퇴직금 = 1일 평균임금 × 30 × (재직일수 ÷ 365)</td></tr>
+              <tr><th scope="row">핵심 기준</th><td>구직급여 60% · 1일 상한 68,100원 · 하한 66,048원 · 소정급여일수 120~270일</td></tr>
+              <tr><th scope="row">예시 결과</th><td>3개월 임금 900만원·92일·재직 730일 → 퇴직금 5,869,565원</td></tr>
+              <tr><th scope="row">출처</th><td>고용노동부 · 고용24</td></tr>
+              <tr><th scope="row">기준일</th><td>2026-12-03</td></tr>
+            </tbody>
+          </table>
           <ol class="ev-list">
             <li class="ev-item">
               <span class="ev-num" aria-hidden="true">①</span>
@@ -513,6 +524,7 @@
           <li><a href="salary.html">연봉·월급 실수령액</a></li>
           <li><a href="housing.html">전세 vs 월세·대출이자</a></li>
           <li><a href="living.html">난방비·1/N 정산</a></li>
+          <li><a href="health-insurance.html">퇴직 후 건강보험료·임의계속가입</a></li>
           <li><a href="index.html">전체 계산기 보기</a></li>
         </ul>
       </article>
@@ -551,6 +563,7 @@
           <li><a href="guide-jeonse-vs-wolse.html">가이드: 전세 vs 월세</a></li>
           <li><a href="guide-yearend-tax-2026.html">가이드: 월세 세액공제 108만원</a></li>
           <li><a href="guide-loan-dsr-2026.html">가이드: 스트레스 DSR·상환방식·대환</a></li>
+          <li><a href="guide-health-insurance-2026.html">가이드: 건강보험료·피부양자</a></li>
           <li><a href="about.html">사이트 소개</a></li>
           <li><a href="contact.html">문의·피드백</a></li>
           <li><a href="privacy.html">개인정보처리방침</a></li>
@@ -565,9 +578,10 @@
   </div>
 </footer>
 
-<script src="assets/calc-core.js"></script>
-<script src="assets/common.js"></script>
+<script src="assets/calc-core.js?v=6.5.5" defer></script>
+<script src="assets/common.js?v=6.5.5" defer></script>
 <script>
+document.addEventListener('DOMContentLoaded', function () {
 (function () {
   'use strict';
 
@@ -670,6 +684,7 @@
   calcUnemployment();
   calcLeave();
 })();
+});
 </script>
 </body>
 </html>

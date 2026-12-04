@@ -12,7 +12,7 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>2026 대출 이자·상환방식·스트레스 DSR 3단계 계산기 | 원리금균등·원금균등·만기일시 비교</title>
-<meta name="description" content="2026년 하반기 스트레스 DSR 3단계 기준(수도권 주담대 3.0%p, 지방 0.75%p, 신용대출 1.5%p)으로 내 대출 한도를 계산하세요. 원리금균등·원금균등·만기일시 총 이자 비교, 연도별 상환 스케줄, 중도상환수수료를 넣은 대환 손익분기점까지 한 페이지에서 확인합니다.">
+<meta name="description" content="2026년 하반기 스트레스 DSR 3단계(수도권 3.0%p, 지방 0.75%p, 신용대출 1.5%p)로 대출 한도를 계산하세요. 원리금균등·원금균등·만기일시 총 이자 비교, 연도별 상환 스케줄, 대환 손익분기점까지 확인합니다.">
 <meta name="keywords" content="스트레스 DSR 계산기, 2026 DSR 3단계, 스트레스 금리 3.0%p, 지방 주담대 2단계, 신용대출 1억원, 대출 한도 계산, 원리금균등 원금균등 차이, 만기일시상환, 대환 손익분기점, 중도상환수수료 계산">
 <meta name="robots" content="index,follow">
 <meta name="naver-site-verification" content="55b7a76e51ff5834807ed6a75e122349536f48b0" />
@@ -34,7 +34,7 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=6.5.5">
 <!-- ADSENSE: 승인 후 주석 해제 + 게시자 ID 교체
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 -->
@@ -255,6 +255,7 @@
           </div>
         </div>
       </div>
+      <p class="ev-jump"><a href="#evidence">계산 근거 보기</a> — 공식·요율·출처를 한눈에</p>
       <div class="ad-slot" aria-hidden="true">광고 영역 (AdSense 승인 후 표시)</div>
     </div>
   </section>
@@ -547,9 +548,19 @@
   <section class="content">
     <div class="wrap wrap-narrow">
       <article class="card card-pad doc">
-        <section class="ev" aria-labelledby="ev-title">
+        <section class="ev" id="evidence" aria-labelledby="ev-title">
           <h2 id="ev-title">이 계산기의 근거 — 2026년 12월 기준</h2>
           <p class="ev-lede">어떤 공식과 요율로 계산했는지 먼저 밝혀 둡니다. 같은 내용을 아래 본문에서 표와 예시로 더 자세히 설명합니다.</p>
+          <table class="ev-summary">
+            <caption>한눈에 보기 — 2026년 12월 3일 확인</caption>
+            <tbody>
+              <tr><th scope="row">계산 공식</th><td>DSR = 연간 원리금 상환액 ÷ 연소득 · 한도 = (연소득 × DSR 한도 − 기존 상환액) 역산</td></tr>
+              <tr><th scope="row">핵심 기준</th><td>DSR 한도 은행 40%·2금융 50% · 스트레스 금리 수도권 3.0%p·지방 0.75%p·신용 1.5%p</td></tr>
+              <tr><th scope="row">예시 결과</th><td>연소득 6,000만원·3억원·4.2%·30년 → 최대 한도 1억 4,732만원</td></tr>
+              <tr><th scope="row">출처</th><td>금융위원회 · 은행연합회 (2026년 하반기 운영방안)</td></tr>
+              <tr><th scope="row">기준일</th><td>2026-12-03 (2026-07-01~12-31 적용)</td></tr>
+            </tbody>
+          </table>
           <ol class="ev-list">
             <li class="ev-item">
               <span class="ev-num" aria-hidden="true">①</span>
@@ -648,6 +659,17 @@
         83만 6,250원으로 줄어들고, 총 이자는 1억 8,953만원입니다. 만기일시는 30년 내내 월 105만원의 이자만 내다가
         마지막에 3억 1,050만원을 한 번에 갚아야 하고, 총 이자는 3억 7,800만원으로 가장 많습니다.
         원금균등과 만기일시의 이자 차이는 <strong>1억 8,848만원</strong>입니다.</p>
+        <figure class="diagram" aria-labelledby="fig-loan">
+          <figcaption id="fig-loan"><strong>3억원·연 4.2%·30년, 상환방식별 총 이자</strong>
+          원금균등이 3,861만원 적지만 첫해 상환액이 커서 DSR 한도는 줄어듭니다.</figcaption>
+          <div class="hbars" role="img" aria-label="총 이자 비교: 원리금균등 2억 2,814만원, 원금균등 1억 8,953만원">
+            <div class="hbar"><span class="k">원리금균등</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="v">2억 2,814만</span></div>
+            <div class="hbar"><span class="k">원금균등</span><span class="track"><span class="fill alt" style="width:83.1%"></span></span><span class="v">1억 8,953만</span></div>
+          </div>
+          <p class="diagram-note">첫 달 상환액은 원리금균등 1,467,052원, 원금균등 1,883,333원입니다.
+          같은 소득으로 심사하면 원금균등 쪽 1년차 상환 부담이 480만원 커서 빌릴 수 있는 금액이 줄어듭니다.</p>
+        </figure>
+
         <div class="table-scroll">
           <table class="data-table">
             <caption>3억원·연 4.2%·30년 상환방식별 비교 (원 단위 반올림)</caption>
@@ -823,6 +845,7 @@
           <li><a href="guide-loan-dsr-2026.html">2026 하반기 스트레스 DSR·상환방식·대환 총정리 가이드</a></li>
           <li><a href="salary.html">연봉·월급 실수령액 계산</a></li>
           <li><a href="health-insurance.html">건강보험료·피부양자 점검</a></li>
+          <li><a href="yearend-tax.html">연말정산 미리보기</a></li>
           <li><a href="index.html">전체 계산기 보기</a></li>
         </ul>
       </article>
@@ -861,6 +884,7 @@
           <li><a href="guide-jeonse-vs-wolse.html">가이드: 전세 vs 월세</a></li>
           <li><a href="guide-yearend-tax-2026.html">가이드: 월세 세액공제 108만원</a></li>
           <li><a href="guide-loan-dsr-2026.html">가이드: 스트레스 DSR·상환방식·대환</a></li>
+          <li><a href="guide-health-insurance-2026.html">가이드: 건강보험료·피부양자</a></li>
           <li><a href="about.html">사이트 소개</a></li>
           <li><a href="contact.html">문의·피드백</a></li>
           <li><a href="privacy.html">개인정보처리방침</a></li>
@@ -875,9 +899,10 @@
   </div>
 </footer>
 
-<script src="assets/loan-core.js"></script>
-<script src="assets/common.js"></script>
+<script src="assets/loan-core.js?v=6.5.5" defer></script>
+<script src="assets/common.js?v=6.5.5" defer></script>
 <script>
+document.addEventListener('DOMContentLoaded', function () {
 (function () {
   'use strict';
 
@@ -1144,6 +1169,7 @@
     document.addEventListener('DOMContentLoaded', recalcAll);
   }
 })();
+});
 </script>
 </body>
 </html>
