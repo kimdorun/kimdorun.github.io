@@ -918,3 +918,44 @@ select { appearance: none; background-image: none; padding-right: 34px; }
 @media (max-width: 520px) {
   .dec-list { grid-template-columns: 1fr; }
 }
+
+/* ---------- 애드센스 5종 근거 블록 (v6.5.4) ---------- */
+.ev {
+  margin: 0 0 30px;
+  padding: 18px 20px 4px;
+  background: #f8faff;
+  border: 1px solid #dbe4f6;
+  border-radius: var(--radius-sm);
+}
+.ev > h2 { margin: 0 0 4px; font-size: 1.0625rem; }
+.ev-lede { margin: 0 0 14px; font-size: .8125rem; line-height: 1.6; color: var(--ink-soft); }
+.ev-list { margin: 0; padding: 0; list-style: none; }
+.ev-item {
+  display: grid;
+  grid-template-columns: 26px 1fr;
+  gap: 10px;
+  padding: 0 0 12px;
+  margin: 0 0 12px;
+  border-bottom: 1px solid #e6ecf8;
+}
+.ev-item:last-child { border-bottom: 0; margin-bottom: 0; }
+.ev-num {
+  font-size: .9375rem;
+  line-height: 1.55;
+  color: var(--brand);
+  font-weight: 700;
+}
+.ev-body h3 { margin: 0 0 2px; font-size: .875rem; letter-spacing: -.01em; }
+.ev-body p { margin: 0; font-size: .8125rem; line-height: 1.7; color: var(--ink-soft); }
+.ev-body strong { color: var(--ink); }
+.ev-body code {
+  font-family: var(--mono);
+  font-size: .75rem;
+  background: #eef2fa;
+  padding: 1px 4px;
+  border-radius: 4px;
+}
+@media (max-width: 520px) {
+  .ev { padding: 15px 15px 2px; }
+  .ev-item { grid-template-columns: 22px 1fr; gap: 8px; }
+}

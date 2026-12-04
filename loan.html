@@ -120,7 +120,6 @@
       <a href="yearend-tax.html">연말정산</a>
       <a href="health-insurance.html">건강보험</a>
       <a href="loan.html">대출·DSR</a>
-      <a href="hwpx-check.html">HWPX 점검</a>
       <a href="about.html">소개</a>
     </nav>
   </div>
@@ -548,6 +547,48 @@
   <section class="content">
     <div class="wrap wrap-narrow">
       <article class="card card-pad doc">
+        <section class="ev" aria-labelledby="ev-title">
+          <h2 id="ev-title">이 계산기의 근거 — 2026년 12월 기준</h2>
+          <p class="ev-lede">어떤 공식과 요율로 계산했는지 먼저 밝혀 둡니다. 같은 내용을 아래 본문에서 표와 예시로 더 자세히 설명합니다.</p>
+          <ol class="ev-list">
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">①</span>
+              <div class="ev-body">
+                <h3>계산 공식</h3>
+                <p>DSR = 모든 대출의 연간 원리금 상환액 ÷ 연소득 · 스트레스 DSR은 실제 금리에 ‘스트레스 금리 × 기본 적용비율 × 대출유형별 반영비율’을 더한 심사금리로 같은 비율을 계산합니다. 최대 한도는 (연소득 × DSR 한도 − 기존 대출 연간 원리금)을 심사금리의 연간 원리금으로 나눠 역산합니다.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">②</span>
+              <div class="ev-body">
+                <h3>적용 요율·기준 (2026년 하반기)</h3>
+                <p>DSR 한도 은행권 40%·제2금융권 50% · 스트레스 금리(2026-07-01~12-31): 수도권·규제지역 주담대 3.0%p × 100%, 지방 주담대 1.5%p × 50%(=0.75%p), 신용대출 1.5%p(총 잔액 1억원 초과 시) · 대출유형별 반영비율은 변동형 100%, 혼합형 80·60·40·0%, 주기형 40·30·20·0%입니다.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">③</span>
+              <div class="ev-body">
+                <h3>계산 예시</h3>
+                <p>연소득 6,000만원·기존 대출 연간 원리금 1,200만원 조건에서 3억원·연 4.2%·30년을 신청하면, 스트레스 적용 금리 7.2% 기준 최대 한도는 약 <strong>1억 4,732만원</strong>입니다. 같은 조건에서 지역만 지방으로 바꾸면 약 <strong>1억 8,734만원</strong>까지 늘어납니다.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">④</span>
+              <div class="ev-body">
+                <h3>공식 출처</h3>
+                <p>금융위원회 금융행정지도 제2024-002호·공고 제2025-954호(스트레스 DSR 3단계, 유효기간 2026.7.1.~12.31.) · 은행연합회 「2026년 하반기 스트레스 DSR 운영방안」 · 은행업감독규정·상호금융업감독규정(DSR 40%·50%). 확인: <a href="https://www.fsc.go.kr/" rel="noopener nofollow" target="_blank">금융위원회</a>.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">⑤</span>
+              <div class="ev-body">
+                <h3>기준일·최종 확인</h3>
+                <p>2026년 12월 3일 확인. 스트레스 금리는 매년 6월·12월에 다시 발표되므로 대출 실행 시점의 값을 확인해야 하고, 2026년 12월 31일 이후 구간은 다음 운영방안 발표로 바뀝니다.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
         <h2>2026년 하반기, 대출 한도를 정하는 숫자가 바뀌었습니다</h2>
         <p>2026년 7월 1일부터 12월 31일까지 시행되는 금융위원회의 스트레스 DSR 행정지도(관리번호 제2024-002호)는
         대출 심사에서 <strong>실제 금리에 가산금리를 얹은 금리</strong>로 상환 능력을 따지도록 합니다.
@@ -808,7 +849,7 @@
           <li><a href="yearend-tax.html">연말정산 미리보기</a></li>
           <li><a href="health-insurance.html">건강보험료·피부양자</a></li>
           <li><a href="loan.html">대출·스트레스 DSR</a></li>
-          <li><a href="hwpx-check.html">HWPX 서식 점검</a></li>
+          <li><a href="hwpx-check.html">HWPX 서식 점검(부가 도구)</a></li>
         </ul>
       </div>
       <div>
@@ -828,8 +869,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span data-year>2026</span> 생활금융 계산기 허브. All rights reserved.</span>
-      <span>본 사이트의 계산 결과는 참고용이며 법적·세무적 효력이 없습니다.</span>
+      <span>© <span data-year>2026</span> 생활금융 계산기 허브 · 운영 도은 컴퍼니(Doeun Company)</span>
+      <span>본 사이트는 참고용 시뮬레이터입니다. 운영자는 세무사·노무사 등 전문 자격을 보유하지 않으며, 계산 결과는 법적·세무적 효력이 없습니다.</span>
     </div>
   </div>
 </footer>

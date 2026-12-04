@@ -136,7 +136,6 @@
       <a href="yearend-tax.html">연말정산</a>
       <a href="health-insurance.html">건강보험</a>
       <a href="loan.html">대출·DSR</a>
-      <a href="hwpx-check.html">HWPX 점검</a>
       <a href="about.html">소개</a>
     </nav>
   </div>
@@ -353,6 +352,48 @@
   <section class="content">
     <div class="wrap wrap-narrow">
       <article class="card card-pad">
+        <section class="ev" aria-labelledby="ev-title">
+          <h2 id="ev-title">이 계산기의 근거 — 2026년 12월 기준</h2>
+          <p class="ev-lede">어떤 공식과 요율로 계산했는지 먼저 밝혀 둡니다. 같은 내용을 아래 본문에서 표와 예시로 더 자세히 설명합니다.</p>
+          <ol class="ev-list">
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">①</span>
+              <div class="ev-body">
+                <h3>계산 공식</h3>
+                <p>1일 평균임금 = 퇴직 전 3개월 임금 총액 ÷ 3개월 총일수(89~92일) · 퇴직금 = 1일 평균임금 × 30 × (재직일수 ÷ 365). 구직급여 = 1일 평균임금 × 60%(상·하한 적용) × 소정급여일수 · 연차수당 = 미사용 일수 × (월 통상임금 ÷ 209 × 8).</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">②</span>
+              <div class="ev-body">
+                <h3>적용 요율·기준 (2026년)</h3>
+                <p>구직급여 지급률 60% · 1일 상한 68,100원(기초일액 상한 113,500원 × 60%) · 1일 하한 66,048원(최저임금 10,320원 × 8시간 × 80%) · 소정급여일수 120~270일(나이·고용보험 기간) · 연차 1년 이상 15일, 최대 25일.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">③</span>
+              <div class="ev-body">
+                <h3>계산 예시</h3>
+                <p>3개월 임금 총액 9,000,000원 · 총일수 92일 · 재직 730일 → 1일 평균임금 97,826.09원, 퇴직금 <strong>5,869,565원</strong>. 월 통상임금 300만원 · 미사용 연차 5일 → 1일 통상임금 114,832.5원, 연차수당 <strong>574,162원</strong>입니다.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">④</span>
+              <div class="ev-body">
+                <h3>공식 출처</h3>
+                <p>근로자퇴직급여보장법 제8조(퇴직금) · 근로기준법 제2조(평균임금)·제60조(연차 유급휴가) · 고용보험법 제50조 및 별표 1(소정급여일수) · 고용노동부 고시(구직급여 상·하한). 확인: <a href="https://www.moel.go.kr/" rel="noopener nofollow" target="_blank">고용노동부</a>, <a href="https://www.work24.go.kr/" rel="noopener nofollow" target="_blank">고용24</a>.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">⑤</span>
+              <div class="ev-body">
+                <h3>기준일·최종 확인</h3>
+                <p>2026년 12월 3일 확인. 2028년부터 구직급여 산정 기준이 ‘이직 전 3개월 평균임금’에서 ‘1년간 월평균 보수’로 바뀔 예정이라, 그 이후에는 이 계산기의 상·하한 적용 방식도 함께 달라집니다.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
         <h2>퇴직금 계산 공식과 평균임금의 범위</h2>
         <p>퇴직금은 근로자퇴직급여보장법에 따라 계속 근로기간 1년 이상인 근로자에게 발생합니다. 계산의 출발점은 <strong>1일 평균임금</strong>입니다. 평균임금은 퇴직일 이전 3개월 동안 지급된 임금 총액을 그 기간의 달력상 총일수로 나눈 값으로, 근로기준법 제2조가 정한 방식입니다.</p>
         <div class="formula">1일 평균임금 = 최근 3개월 임금 총액 ÷ 3개월 총일수(89~92일)
@@ -498,7 +539,7 @@
           <li><a href="yearend-tax.html">연말정산 미리보기</a></li>
           <li><a href="health-insurance.html">건강보험료·피부양자</a></li>
           <li><a href="loan.html">대출·스트레스 DSR</a></li>
-          <li><a href="hwpx-check.html">HWPX 서식 점검</a></li>
+          <li><a href="hwpx-check.html">HWPX 서식 점검(부가 도구)</a></li>
         </ul>
       </div>
       <div>
@@ -518,8 +559,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span data-year>2026</span> 생활금융 계산기 허브. All rights reserved.</span>
-      <span>본 사이트의 계산 결과는 참고용이며 법적·세무적 효력이 없습니다.</span>
+      <span>© <span data-year>2026</span> 생활금융 계산기 허브 · 운영 도은 컴퍼니(Doeun Company)</span>
+      <span>본 사이트는 참고용 시뮬레이터입니다. 운영자는 세무사·노무사 등 전문 자격을 보유하지 않으며, 계산 결과는 법적·세무적 효력이 없습니다.</span>
     </div>
   </div>
 </footer>

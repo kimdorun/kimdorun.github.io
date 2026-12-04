@@ -136,7 +136,6 @@
       <a href="yearend-tax.html">연말정산</a>
       <a href="health-insurance.html">건강보험</a>
       <a href="loan.html">대출·DSR</a>
-      <a href="hwpx-check.html">HWPX 점검</a>
       <a href="about.html">소개</a>
     </nav>
   </div>
@@ -301,6 +300,48 @@
   <section class="content">
     <div class="wrap wrap-narrow">
       <article class="card card-pad">
+        <section class="ev" aria-labelledby="ev-title">
+          <h2 id="ev-title">이 계산기의 근거 — 2026년 12월 기준</h2>
+          <p class="ev-lede">어떤 공식과 요율로 계산했는지 먼저 밝혀 둡니다. 같은 내용을 아래 본문에서 표와 예시로 더 자세히 설명합니다.</p>
+          <ol class="ev-list">
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">①</span>
+              <div class="ev-body">
+                <h3>계산 공식</h3>
+                <p>예상 요금 = 사용량 × 단가 + 기본료 · 1인당 부담 = 예상 요금 ÷ 인원 · 절감액 = 사용량 × 절감률 × 단가. 더치페이는 기본 1/N = (총액 − 개별 추가 항목 합계) ÷ 인원, 각자 부담 = 기본 1/N + 그 사람의 개별 항목입니다.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">②</span>
+              <div class="ev-body">
+                <h3>적용 요율·기준 (2026년)</h3>
+                <p>도시가스는 m³당 800~1,000원대(지역·계절별 원료비 조정, 기본료 별도) · 주택용 전기는 200kWh·400kWh 구간 누진제 · 관리비는 공동주택관리법 시행령 제23조에 따라 공용관리비와 개별사용료(전기·수도·가스)로 구분해 부과됩니다.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">③</span>
+              <div class="ev-body">
+                <h3>계산 예시</h3>
+                <p>도시가스 60m³ × 900원 + 기본료 1,100원 = <strong>55,100원</strong>, 사용량 10% 절감 시 5,400원이 줄어듭니다. 모임 총액 240,000원·4명·A의 추가 주류 20,000원 → 기본 1/N 55,000원, A 75,000원, 나머지 3명 55,000원으로 합계가 총액과 일치합니다.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">④</span>
+              <div class="ev-body">
+                <h3>공식 출처</h3>
+                <p>한국가스공사 도시가스 요금 안내 및 지역 도시가스사 요금표 · 한국전력공사 주택용 전기요금표(누진제) · 공동주택관리법 시행령 제23조(관리비 항목) · 국토교통부 공동주택관리정보시스템. 확인: <a href="https://cyber.kepco.co.kr/" rel="noopener nofollow" target="_blank">한전 사이버지점</a>, <a href="https://www.kogas.or.kr/" rel="noopener nofollow" target="_blank">한국가스공사</a>, <a href="https://www.k-apt.go.kr/" rel="noopener nofollow" target="_blank">K-apt</a>.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">⑤</span>
+              <div class="ev-body">
+                <h3>기준일·최종 확인</h3>
+                <p>2026년 12월 3일 확인. 도시가스 단가는 지역·계절·요금제에 따라 달라지므로, 예측에는 가장 최근 고지서의 단가를 넣는 것이 가장 정확합니다.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
         <h2>도시가스 요금은 어떻게 구성되나요</h2>
         <p>도시가스 고지서는 크게 <strong>기본료</strong>와 <strong>사용량 요금</strong>으로 나뉩니다. 기본료는 사용량과 관계없이 매달 붙는 고정 비용이고, 사용량 요금은 m³ 단위로 부과됩니다. 여기에 부가가치세와 지방소비세가 더해지고, 계절별로 원료비가 조정되기 때문에 같은 사용량이라도 1월과 5월의 요금이 크게 다릅니다.</p>
         <div class="formula">예상 요금 = (사용량 × 단가) + 기본료
@@ -425,7 +466,7 @@
           <li><a href="yearend-tax.html">연말정산 미리보기</a></li>
           <li><a href="health-insurance.html">건강보험료·피부양자</a></li>
           <li><a href="loan.html">대출·스트레스 DSR</a></li>
-          <li><a href="hwpx-check.html">HWPX 서식 점검</a></li>
+          <li><a href="hwpx-check.html">HWPX 서식 점검(부가 도구)</a></li>
         </ul>
       </div>
       <div>
@@ -445,8 +486,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span data-year>2026</span> 생활금융 계산기 허브. All rights reserved.</span>
-      <span>본 사이트의 계산 결과는 참고용이며 법적·세무적 효력이 없습니다.</span>
+      <span>© <span data-year>2026</span> 생활금융 계산기 허브 · 운영 도은 컴퍼니(Doeun Company)</span>
+      <span>본 사이트는 참고용 시뮬레이터입니다. 운영자는 세무사·노무사 등 전문 자격을 보유하지 않으며, 계산 결과는 법적·세무적 효력이 없습니다.</span>
     </div>
   </div>
 </footer>

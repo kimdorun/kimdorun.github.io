@@ -103,7 +103,6 @@
       <a href="yearend-tax.html">연말정산</a>
       <a href="health-insurance.html">건강보험</a>
       <a href="loan.html">대출·DSR</a>
-      <a href="hwpx-check.html">HWPX 점검</a>
       <a href="about.html">소개</a>
     </nav>
   </div>
@@ -213,6 +212,48 @@
   <section class="content">
     <div class="wrap wrap-narrow">
       <article class="card card-pad">
+        <section class="ev" aria-labelledby="ev-title">
+          <h2 id="ev-title">이 계산기의 근거 — 2026년 12월 기준</h2>
+          <p class="ev-lede">어떤 공식과 요율로 계산했는지 먼저 밝혀 둡니다. 같은 내용을 아래 본문에서 표와 예시로 더 자세히 설명합니다.</p>
+          <ol class="ev-list">
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">①</span>
+              <div class="ev-body">
+                <h3>계산 공식</h3>
+                <p>실수령액 = 세전 월급 − (4대보험 + 소득세 + 지방소득세). 4대보험은 국민연금(기준소득월액 × 4.75%), 건강보험(과세 대상 월급 × 3.595%), 장기요양(건강보험료 × 13.14%), 고용보험(과세 대상 월급 × 0.9%)의 합입니다. 소득세는 연간 과세표준에 기본세율을 적용하고 근로소득공제·근로소득세액공제를 반영한 뒤 12로 나눕니다.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">②</span>
+              <div class="ev-body">
+                <h3>적용 세율·요율 (2026년)</h3>
+                <p>국민연금 9.5%(근로자 4.75%, 기준소득월액 41만~659만원) · 건강보험 7.19%(근로자 3.595%) · 장기요양보험 건강보험료의 13.14% · 고용보험 1.8%(근로자 0.9%). 산재보험은 사업주가 전액 부담하므로 급여 공제에 없습니다. 비과세 식대는 월 20만원까지 과세 대상 월급에서 빠집니다.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">③</span>
+              <div class="ev-body">
+                <h3>계산 예시</h3>
+                <p>세전 월 300만원 · 비과세 식대 20만원 · 부양가족 1명 → 국민연금 133,000원 + 건강보험 100,660원 + 장기요양 13,220원 + 고용보험 25,200원 = <strong>4대보험 272,080원</strong>, 소득세·지방소득세 95,040원, <strong>실수령액 2,632,880원</strong>(공제율 12.2%)입니다.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">④</span>
+              <div class="ev-body">
+                <h3>공식 출처</h3>
+                <p>국민연금법 및 국민연금공단 보험료율 안내 · 국민건강보험공단 2026년 보험료율 안내(7.19%·13.14%) · 고용보험법 및 고용노동부(1.8%) · 소득세법 제47조·제55조·제59조와 국세청 근로소득 간이세액표. 확인: <a href="https://www.nps.or.kr/" rel="noopener nofollow" target="_blank">국민연금공단</a>, <a href="https://www.nhis.or.kr/" rel="noopener nofollow" target="_blank">국민건강보험공단</a>, <a href="https://www.nts.go.kr/" rel="noopener nofollow" target="_blank">국세청</a>.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">⑤</span>
+              <div class="ev-body">
+                <h3>기준일·최종 확인</h3>
+                <p>2026년 12월 3일 확인. 요율은 2026년 귀속 기준이며, 국민연금은 2033년까지 매년 0.5%p씩 인상될 예정이므로 2027년 이후에는 값이 달라집니다. 실제 급여명세서와 차이가 나면 회사 인사팀 또는 국세청 상담(126)으로 확인하세요.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
         <h2>2026년 실수령액 계산 공식</h2>
         <p>실수령액은 "세전 월급에서 근로자가 실제로 부담하는 돈"을 빼서 구합니다. 회사가 내는 몫은 급여명세서의 공제 항목에 들어가지 않으므로 실수령액에도 영향을 주지 않습니다. 이 계산기는 아래 순서를 그대로 따릅니다.</p>
         <div class="formula">1) 과세 대상 월급 = 세전 월급 − 비과세 식대(월 20만원 한도)
@@ -352,7 +393,7 @@
           <li><a href="yearend-tax.html">연말정산 미리보기</a></li>
           <li><a href="health-insurance.html">건강보험료·피부양자</a></li>
           <li><a href="loan.html">대출·스트레스 DSR</a></li>
-          <li><a href="hwpx-check.html">HWPX 서식 점검</a></li>
+          <li><a href="hwpx-check.html">HWPX 서식 점검(부가 도구)</a></li>
         </ul>
       </div>
       <div>
@@ -372,8 +413,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span data-year>2026</span> 생활금융 계산기 허브. All rights reserved.</span>
-      <span>본 사이트의 계산 결과는 참고용이며 법적·세무적 효력이 없습니다.</span>
+      <span>© <span data-year>2026</span> 생활금융 계산기 허브 · 운영 도은 컴퍼니(Doeun Company)</span>
+      <span>본 사이트는 참고용 시뮬레이터입니다. 운영자는 세무사·노무사 등 전문 자격을 보유하지 않으며, 계산 결과는 법적·세무적 효력이 없습니다.</span>
     </div>
   </div>
 </footer>
