@@ -34,7 +34,7 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="assets/style.css?v=6.5.5">
+<link rel="stylesheet" href="assets/style.css?v=6.5.6">
 <!-- ADSENSE: 승인 후 주석 해제 + 게시자 ID 교체
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 -->
@@ -55,37 +55,83 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://kimdorun.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "연말정산 미리보기",
+      "item": "https://kimdorun.github.io/yearend-tax.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {
       "@type": "Question",
       "name": "연말정산 미리보기는 언제까지 볼 수 있나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "2026년 귀속 연말정산 미리보기는 2026년 10월 28일부터 12월 18일까지 홈택스에서 운영됩니다. 홈택스 로그인 후 장려금·연말정산·기부금 → 편리한 연말정산 → 연말정산 미리보기 순서로 들어갑니다. 이 기간이 지나면 1월 연말정산 간소화 자료가 열릴 때까지 예상 세액을 다시 계산하기 어렵습니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2026년 귀속 연말정산 미리보기는 2026년 10월 28일부터 12월 18일까지 홈택스에서 운영됩니다. 홈택스 로그인 후 장려금·연말정산·기부금 → 편리한 연말정산 → 연말정산 미리보기 순서로 들어갑니다. 이 기간이 지나면 1월 연말정산 간소화 자료가 열릴 때까지 예상 세액을 다시 계산하기 어렵습니다. 미리보기 마감일은 회사의 공제신고서 제출 마감일과 다르므로, 제출 일정은 회사 안내를 따로 확인하세요. 월세·연금저축 공제의 계산 구조와 필요한 증빙은 월세 세액공제 108만원 가이드에 정리해 두었습니다."
+      }
     },
     {
       "@type": "Question",
       "name": "총급여 25% 문턱은 어떤 카드 사용액으로 채우나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "신용카드·체크카드·현금영수증·전통시장·대중교통 사용액을 모두 합쳐 총급여의 25%를 넘으면 그 초과분부터 소득공제가 시작됩니다. 다만 차감 순서는 공제율이 낮은 신용카드부터이고, 그다음 체크카드·현금영수증, 마지막으로 전통시장·대중교통 순입니다. 그래서 문턱은 신용카드로 채우고 넘긴 뒤에 체크카드를 쓰는 조합이 유리합니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "신용카드·체크카드·현금영수증·전통시장·대중교통 사용액을 모두 합쳐 총급여의 25%를 넘으면 그 초과분부터 소득공제가 시작됩니다. 다만 차감 순서는 공제율이 낮은 신용카드부터이고, 그다음 체크카드·현금영수증, 마지막으로 전통시장·대중교통 순입니다. 그래서 문턱은 신용카드로 채우고 넘긴 뒤에 체크카드를 쓰는 조합이 유리합니다."
+      }
     },
     {
       "@type": "Question",
       "name": "12월에 체크카드로 바꾸면 정말 세금이 줄어드나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "이미 쓸 돈의 결제수단만 바꾸는 경우라면 소득공제가 늘어납니다. 신용카드 15%와 체크카드 30%의 차이인 15%p가 그대로 공제액 증가분이 되고, 여기에 본인의 한계세율을 곱한 만큼 세금이 줄어듭니다. 다만 공제 한도를 이미 채웠다면 결제수단을 바꿔도 공제는 늘지 않고, 공제를 위해 소비 자체를 늘리는 것은 손해입니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이미 쓸 돈의 결제수단만 바꾸는 경우라면 소득공제가 늘어납니다. 신용카드 15%와 체크카드 30%의 차이인 15%p가 그대로 공제액 증가분이 되고, 여기에 본인의 한계세율을 곱한 만큼 세금이 줄어듭니다. 다만 공제 한도를 이미 채웠다면 결제수단을 바꿔도 공제는 늘지 않고, 공제를 위해 소비 자체를 늘리는 것은 손해입니다. 이 계산기의 ‘12월 전환 효과’는 한도 잔여분까지만 인정해 계산합니다."
+      }
     },
     {
       "@type": "Question",
       "name": "월세 세액공제는 세대원도 받을 수 있나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "원칙적으로는 무주택 세대주가 신청합니다. 다만 세대주가 주택 관련 공제를 받지 않는 경우에는 세대원도 받을 수 있고, 2026년 지출분부터는 세대주와 주소가 다른 배우자도 각자 요건을 갖추면 공제를 받을 수 있습니다(부부 합산 연 1,000만원 한도). 총급여 5,500만원 이하는 연 1,000만원 한도에서 17%, 5,500만원 초과 8,000만원 이하는 15%가 적용되고, 8,000만원을 넘으면 공제가 없습니다. 계약서, 주민등록등본, 전입일이 확인되는 현황, 월세 지급 증빙이 필요합니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "원칙적으로는 무주택 세대주가 신청합니다. 다만 세대주가 주택 관련 공제를 받지 않는 경우에는 세대원도 받을 수 있고, 2026년 지출분부터는 세대주와 주소가 다른 배우자도 각자 요건을 갖추면 공제를 받을 수 있습니다(부부 합산 연 1,000만원 한도). 총급여 5,500만원 이하는 연 1,000만원 한도에서 17%, 5,500만원 초과 8,000만원 이하는 15%가 적용되고, 8,000만원을 넘으면 공제가 없습니다. 계약서, 주민등록등본, 전입일이 확인되는 현황, 월세 지급 증빙이 필요합니다."
+      }
     },
     {
       "@type": "Question",
       "name": "연금저축과 IRP는 합쳐서 900만원인가요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "네. 연금저축(600만원)과 IRP·퇴직연금 DC(300만원)를 합쳐 연 900만원까지 세액공제 대상입니다. 총급여 5,500만원 이하는 16.5%, 초과는 13.2%를 곱해 공제액을 계산합니다. 납입하지 않은 여력이 있다면 12월 말까지 넣는 금액도 올해 공제에 포함됩니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 연금저축(600만원)과 IRP·퇴직연금 DC(300만원)를 합쳐 연 900만원까지 세액공제 대상입니다. 총급여 5,500만원 이하는 16.5%, 초과는 13.2%를 곱해 공제액을 계산합니다. 납입하지 않은 여력이 있다면 12월 말까지 넣는 금액도 올해 공제에 포함됩니다. 다만 중도 해지하면 그동안 받은 세액공제에 기타소득세가 부과되므로, 여유 자금으로 장기 납입이 가능한 범위에서 결정하세요."
+      }
     },
     {
       "@type": "Question",
       "name": "계산 결과와 실제 환급액이 다른 이유는 무엇인가요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "이 계산기는 카드·월세·연금 공제만 반영하고, 의료비·교육비·기부금·보험료·주택자금 공제와 기납부세액은 넣지 않았습니다. 실제 환급액은 결정세액에서 이미 낸 세금을 뺀 값이므로, 기납부세액이 적으면 오히려 추가 납부가 될 수 있습니다. 정확한 예상액은 홈택스 미리보기와 회사 연말정산 결과로 확인하세요." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이 계산기는 카드·월세·연금 공제만 반영하고, 의료비·교육비·기부금·보험료·주택자금 공제와 기납부세액은 넣지 않았습니다. 실제 환급액은 결정세액에서 이미 낸 세금을 뺀 값이므로, 기납부세액이 적으면 오히려 추가 납부가 될 수 있습니다. 정확한 예상액은 홈택스 미리보기와 회사 연말정산 결과로 확인하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "카드 사용액에 자녀 학원비나 보험료를 넣어도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "학원비·보험료를 카드로 결제했다면 카드 사용액에는 포함됩니다. 다만 교육비·보험료 공제와 카드 소득공제는 각각 별도로 계산되는 항목이라, 같은 지출이 이중으로 세금을 줄여 주지는 않습니다. 이 계산기는 카드 사용액만 반영하므로, 교육비·의료비·보험료 공제는 홈택스 미리보기에서 따로 확인하는 것이 정확합니다."
+      }
     }
   ]
 }
@@ -512,6 +558,8 @@
         <ul class="related">
           <li><a href="salary.html">연봉·월급 실수령액 계산</a></li>
           <li><a href="guide-yearend-tax-2026.html">월세 세액공제 108만원 가이드</a></li>
+          <li><a href="guide-pension-savings-irp-2026.html">연금저축·IRP 세액공제 900만원 가이드</a></li>
+          <li><a href="guide-yearend-refund-2027.html">연말정산 환급금 일정 가이드</a></li>
           <li><a href="guide-salary-2026.html">2026년 월급 명세서 해부 가이드</a></li>
           <li><a href="loan.html">대출·스트레스 DSR</a></li>
           <li><a href="health-insurance.html">건강보험료·피부양자 점검</a></li>
@@ -554,6 +602,8 @@
           <li><a href="guide-yearend-tax-2026.html">가이드: 월세 세액공제 108만원</a></li>
           <li><a href="guide-loan-dsr-2026.html">가이드: 스트레스 DSR·상환방식·대환</a></li>
           <li><a href="guide-health-insurance-2026.html">가이드: 건강보험료·피부양자</a></li>
+          <li><a href="guide-pension-savings-irp-2026.html">가이드: 연금저축·IRP 세액공제</a></li>
+          <li><a href="guide-yearend-refund-2027.html">가이드: 연말정산 환급금 일정</a></li>
           <li><a href="about.html">사이트 소개</a></li>
           <li><a href="contact.html">문의·피드백</a></li>
           <li><a href="privacy.html">개인정보처리방침</a></li>
@@ -568,8 +618,8 @@
   </div>
 </footer>
 
-<script src="assets/yearend-core.js?v=6.5.5" defer></script>
-<script src="assets/common.js?v=6.5.5" defer></script>
+<script src="assets/yearend-core.js?v=6.5.6" defer></script>
+<script src="assets/common.js?v=6.5.6" defer></script>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
 (function () {

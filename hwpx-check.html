@@ -34,7 +34,7 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="assets/style.css?v=6.5.5">
+<link rel="stylesheet" href="assets/style.css?v=6.5.6">
 <!-- ADSENSE: 승인 후 주석 해제 + 게시자 ID 교체
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 -->
@@ -55,31 +55,87 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://kimdorun.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "HWPX 규격 점검",
+      "item": "https://kimdorun.github.io/hwpx-check.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {
       "@type": "Question",
       "name": "업로드한 문서가 서버로 전송되나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 이 페이지는 파일을 읽어 브라우저 메모리에서만 분석합니다. 외부 API 호출도, 전송도 없으며 페이지를 닫으면 파일 내용은 사라집니다. 인터넷을 끊고 페이지를 열어 두었다면 점검이 그대로 동작합니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 이 페이지는 파일을 읽어 브라우저 메모리에서만 분석합니다. 외부 API 호출도, 전송도 없으며 페이지를 닫으면 파일 내용은 사라집니다. 인터넷을 끊고 페이지를 열어 두었다면 점검이 그대로 동작합니다."
+      }
     },
     {
       "@type": "Question",
       "name": "글자 수는 어떻게 세나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "본문 XML의 텍스트 노드를 모두 합쳐 공백 포함과 공백 제외 두 가지로 셉니다. 표 안의 글자도 포함되고, 줄바꿈 문자와 그림은 글자로 세지 않습니다. 공모전마다 기준이 다르므로 공고에 적힌 기준(공백 포함 여부)을 먼저 확인하세요." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "본문 XML의 텍스트 노드를 모두 합쳐 공백 포함과 공백 제외 두 가지로 셉니다. 표 안의 글자도 포함되고, 줄바꿈 문자와 그림은 글자로 세지 않습니다. 공모전마다 기준이 다르므로 공고에 적힌 기준(공백 포함 여부)을 먼저 확인하세요."
+      }
     },
     {
       "@type": "Question",
       "name": ".hwp 파일도 점검할 수 있나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 이 도구는 .hwpx(OWPML, ZIP 구조)만 지원합니다. 구형 .hwp는 압축 구조가 달라 인식되지 않으니 한글에서 다른 이름으로 저장 → .hwpx를 선택해 변환한 뒤 점검하세요." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 이 도구는 .hwpx(OWPML, ZIP 구조)만 지원합니다. 구형 .hwp는 압축 구조가 달라 인식되지 않으니 한글에서 다른 이름으로 저장 → .hwpx를 선택해 변환한 뒤 점검하세요. 변환 후에는 글꼴·표 너비가 조금 달라질 수 있으므로 출력 미리보기로 한 번 더 확인하는 것이 좋습니다."
+      }
     },
     {
       "@type": "Question",
       "name": "왜 공모전 제출 전에 규격을 점검해야 하나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "공모전은 서식(지정 양식)·분량(글자 수)·파일 형식 요건을 어기면 심사 전에 반려되는 경우가 있습니다. 글자 수 초과, 표 누락, OOO 같은 자리표시자 잔존, 확장자 불일치가 대표적인 반려 사유입니다. 제출 직전에 이 네 가지를 확인하는 것만으로 위험을 크게 줄일 수 있습니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "공모전은 서식(지정 양식)·분량(글자 수)·파일 형식 요건을 어기면 심사 전에 반려되는 경우가 있습니다. 글자 수 초과, 표 누락, OOO 같은 자리표시자 잔존, 확장자 불일치가 대표적인 반려 사유입니다. 제출 직전에 이 네 가지를 확인하는 것만으로 위험을 크게 줄일 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "점검 결과의 표·문단 수가 한글 화면과 다른 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "한글 화면은 편집 단위로 보여주지만, 이 도구는 XML 구조를 그대로 셉니다. 표 안의 문단도 문단으로 세고, 표를 감싸는 문단도 따로 잡히기 때문에 숫자가 조금 클 수 있습니다. 절대값보다 양식 원본과 비교한 차이를 보는 것이 중요합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "여러 파일을 한 번에 점검할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "현재는 한 번에 한 파일씩 점검합니다. 파일을 바꾸려면 선택한 파일 옆의 ✕ 버튼으로 지우고 새 파일을 올리면 됩니다. 여러 지원서를 비교할 때는 각 파일의 결과를 ‘결과 복사’ 버튼으로 복사해 표로 정리하면 편리합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "점검 기록이 어디에 저장되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "어디에도 저장되지 않습니다. 서버 전송도, 브라우저 저장소 기록도 남기지 않으며 페이지를 닫으면 즉시 사라집니다. 결과를 보관하려면 화면의 ‘결과 복사’ 버튼으로 직접 복사해 두세요."
+      }
     }
   ]
-
-}</script>
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">본문으로 바로 가기</a>
@@ -467,6 +523,8 @@
           <li><a href="guide-yearend-tax-2026.html">가이드: 월세 세액공제 108만원</a></li>
           <li><a href="guide-loan-dsr-2026.html">가이드: 스트레스 DSR·상환방식·대환</a></li>
           <li><a href="guide-health-insurance-2026.html">가이드: 건강보험료·피부양자</a></li>
+          <li><a href="guide-pension-savings-irp-2026.html">가이드: 연금저축·IRP 세액공제</a></li>
+          <li><a href="guide-yearend-refund-2027.html">가이드: 연말정산 환급금 일정</a></li>
           <li><a href="about.html">사이트 소개</a></li>
           <li><a href="contact.html">문의·피드백</a></li>
           <li><a href="privacy.html">개인정보처리방침</a></li>
@@ -481,8 +539,8 @@
   </div>
 </footer>
 
-<script src="assets/hwpx-check.js?v=6.5.5" defer></script>
-<script src="assets/common.js?v=6.5.5" defer></script>
+<script src="assets/hwpx-check.js?v=6.5.6" defer></script>
+<script src="assets/common.js?v=6.5.6" defer></script>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
 (function () {
