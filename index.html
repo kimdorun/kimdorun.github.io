@@ -12,8 +12,9 @@
 </script>
 <!--
   생활금융 계산기 허브 — 허브 메인 (배포: https://kimdorun.github.io)
-  · 애드센스 승인 후 각 페이지 <head>의 ADSENSE 주석을 해제하고
-    ca-pub-XXXXXXXXXXXXXXXX 를 실제 게시자 ID로 교체하세요. (ads.txt 동일)
+  · 애드센스 배선은 sites/build_v657.py 상단의 PUB_ID·ADS_LIVE 두 스위치로
+    ads.txt·google-adsense-account 메타·adsbygoogle 스크립트가 함께 생성됩니다.
+    (게시자 ID를 손으로 편집하지 마세요.)
 -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>생활금융 계산기 허브 | 2026 연봉 실수령액·시급·주휴수당·퇴직금·연말정산·건강보험료·대출 DSR</title>
@@ -39,10 +40,8 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="assets/style.css?v=6.5.6">
-<!-- ADSENSE: 승인 후 아래 주석을 해제하고 게시자 ID를 교체하세요.
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
--->
+<link rel="stylesheet" href="assets/style.css?v=6.5.7">
+<!-- ADSENSE: build_v657.py 상단의 PUB_ID를 채우면 AdSense 스크립트가 이 자리에 생성됩니다. 광고 로드는 ADS_LIVE=true 이후입니다. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -560,6 +559,6 @@
   </div>
 </footer>
 
-<script src="assets/common.js?v=6.5.6" defer></script>
+<script src="assets/common.js?v=6.5.7" defer></script>
 </body>
 </html>

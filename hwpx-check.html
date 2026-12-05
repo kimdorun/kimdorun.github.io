@@ -14,7 +14,7 @@
 <title>HWPX 규격 점검기 | 공모전 서식·글자 수·표·누락 항목 무료 확인</title>
 <meta name="description" content="한글(.hwpx) 공문서와 공모전 제출 서식을 브라우저에서 바로 점검합니다. 표준 ZIP 무결성(application/hwp+zip), 섹션·문단·표 개수, 공백 포함·제외 글자 수, 이미지 용량, 미완료 자리표시자까지 확인하세요. 파일은 서버로 전송되지 않습니다.">
 <meta name="keywords" content="hwpx 점검, hwpx 글자 수, 공모전 서식 검사, hwpx 규격, 한글 문서 글자수 세기, hwpx 열기, 공문서 검사">
-<meta name="robots" content="index,follow">
+<meta name="robots" content="noindex,follow">
 <meta name="naver-site-verification" content="55b7a76e51ff5834807ed6a75e122349536f48b0" />
 <link rel="canonical" href="https://kimdorun.github.io/hwpx-check.html">
 <meta property="og:type" content="article">
@@ -34,10 +34,9 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="assets/style.css?v=6.5.6">
-<!-- ADSENSE: 승인 후 주석 해제 + 게시자 ID 교체
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
--->
+<link rel="stylesheet" href="assets/style.css?v=6.5.7">
+<!-- v6.5.7: 애드센스 검토 기간에는 주제 이탈 도구를 색인에서 제외(noindex,follow). 승인 후 index,follow로 복귀 -->
+<!-- ADSENSE: build_v657.py 상단의 PUB_ID를 채우면 AdSense 스크립트가 이 자리에 생성됩니다. 광고 로드는 ADS_LIVE=true 이후입니다. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -539,8 +538,8 @@
   </div>
 </footer>
 
-<script src="assets/hwpx-check.js?v=6.5.6" defer></script>
-<script src="assets/common.js?v=6.5.6" defer></script>
+<script src="assets/hwpx-check.js?v=6.5.7" defer></script>
+<script src="assets/common.js?v=6.5.7" defer></script>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
 (function () {

@@ -12,7 +12,7 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>사이트 소개 | 생활금융 계산기 허브</title>
-<meta name="description" content="생활금융 계산기 허브는 직장인과 1인가구를 위해 2026년 공식 요율로 실수령액·퇴직금·전세월세·난방비를 계산하는 무료 도구 모음입니다. 계산 기준과 편집 원칙을 소개합니다.">
+<meta name="description" content="생활금융 계산기 허브는 직장인과 1인가구를 위해 2026년 공식 요율로 실수령액·퇴직금·전세월세·난방비를 계산하는 무료 도구 모음입니다. 계산 기준과 편집 원칙, 숫자를 검증하는 5단계를 소개합니다.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://kimdorun.github.io/about.html">
 <meta property="og:type" content="website">
@@ -32,7 +32,7 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="assets/style.css?v=6.5.6">
+<link rel="stylesheet" href="assets/style.css?v=6.5.7">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -136,6 +136,26 @@
           <li>스트레스 DSR 3단계(2026.7.1.~12.31.) — 금융위원회 금융행정지도 제2024-002호·공고 제2025-954호</li>
         </ul>
 
+        <h2 id="verify">숫자를 검증하는 5단계</h2>
+        <p>계산기에 들어가는 숫자는 다섯 단계를 거쳐 확인합니다. 각 단계의 근거는 페이지의
+        「근거」 블록과 아래 출처 표에 남겨 두었으므로, 결과가 의심스러우면 어느 단계까지 확인된
+        숫자인지 되짚어 볼 수 있습니다.</p>
+        <ol class="verify-steps">
+          <li><strong>법령 원문을 읽습니다.</strong> 근로기준법·소득세법·국민건강보험법처럼 계산의
+          뿌리가 되는 조문을 <a href="https://www.law.go.kr/" target="_blank" rel="noopener noreferrer">국가법령정보센터</a>에서
+          직접 확인하고, 시행일과 별표까지 봅니다.</li>
+          <li><strong>기관 고시·요율표와 대조합니다.</strong> 국민연금공단·국민건강보험공단·고용노동부·국세청·금융위원회가
+          공표한 요율과 상·하한액, 고시 번호를 기준으로 삼습니다. 블로그 요약이나 검색 스니펫은 근거로 쓰지 않습니다.</li>
+          <li><strong>계산식을 손으로 다시 계산합니다.</strong> 계산 엔진에 넣은 공식을 그대로 종이에 옮겨 같은 입력으로
+          손계산하고, 화면에 나온 결과와 원 단위까지 맞는지 대조합니다.</li>
+          <li><strong>예시를 세 구간에서 재현합니다.</strong> 하한·중간·상한(예: 연봉 2,400만원·4,000만원·1억원) 세 지점에서
+          결과를 다시 확인해, 소득 구간이나 요율 구간이 바뀌는 지점에서 계산이 끊기지 않는지 봅니다.</li>
+          <li><strong>기준일과 개정 이력을 남깁니다.</strong> 각 계산기 페이지의 「이 계산기의 근거」 블록과 아래 출처 표에
+          기준일을 적고, 요율이 바뀌면 계산 상수·안내 문구·기준일을 같은 날 함께 갱신합니다.</li>
+        </ol>
+        <p>검증 중에 어긋난 지점을 찾거나 화면의 숫자가 명세서와 다르면 <a href="contact.html">문의·피드백</a>으로
+        알려주세요. 확인한 뒤 해당 페이지의 기준일과 함께 고칩니다.</p>
+
         <h2>데이터 출처와 갱신 시점</h2>
         <p>아래 표는 각 계산기가 참조하는 공식 기준과 반영 시점입니다. 요율이나 법령이 바뀌면 이 표와
         계산 엔진(<code>assets/*-core.js</code>)을 함께 수정하고, 페이지의 기준일도 갱신합니다.</p>
@@ -207,7 +227,7 @@
         확인하는 것을 목표로 합니다.</p>
         <p>계산 결과에 대한 법적·세무적 판단은 제공하지 않으며, 계약이나 신고 전에는 국민연금공단,
         국민건강보험공단, 근로복지공단, 고용24, 국세청 홈택스 또는 세무사·노무사의 확인을 권합니다.</p>
-        <p class="meta">최초 게시: 2026년 11월 · 최근 개정: 2026년 12월 3일(계산 근거 5종 블록·운영자 및 면책 고지 보강) · 계산 기준: 2026년 요율</p>
+        <p class="meta">최초 게시: 2026년 11월 · 최근 개정: 2026년 12월 6일(숫자를 검증하는 5단계 공개·계산 기준 표 기준일 갱신) · 계산 기준: 2026년 요율</p>
       </article>
     </div>
   </section>
@@ -261,6 +281,6 @@
   </div>
 </footer>
 
-<script src="assets/common.js?v=6.5.6" defer></script>
+<script src="assets/common.js?v=6.5.7" defer></script>
 </body>
 </html>

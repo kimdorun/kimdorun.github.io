@@ -1037,3 +1037,22 @@ select { appearance: none; background-image: none; padding-right: 34px; }
 @media (max-width: 420px) {
   .data-table.fit th, .data-table.fit td { padding: 9px 8px; }
 }
+
+/* ---------- v6.5.7: 계산기/가이드 역할 구분 문단 ---------- */
+.guide-scope, .calc-scope {
+  margin: 0 0 20px;
+  padding: 14px 16px;
+  border-left: 3px solid var(--accent, #2257e0);
+  border-radius: 0 8px 8px 0;
+  background: #f4f7ff;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #26324a;
+}
+.guide-scope strong, .calc-scope strong { color: #16203a; }
+.calc-scope { margin-bottom: 24px; }
+@media (max-width: 560px) {
+  .guide-scope, .calc-scope { padding: 12px 13px; font-size: 0.92rem; }
+}
+.verify-steps { counter-reset: none; }
+.verify-steps li { margin-bottom: 10px; }
