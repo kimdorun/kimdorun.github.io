@@ -1056,3 +1056,60 @@ select { appearance: none; background-image: none; padding-right: 34px; }
 }
 .verify-steps { counter-reset: none; }
 .verify-steps li { margin-bottom: 10px; }
+
+/* ---------- v6.5.8: 관련 가이드·계산기 추천 카드 ---------- */
+.reco-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(228px, 1fr));
+  gap: 12px;
+  margin: 0 0 14px;
+}
+.reco-card {
+  display: block;
+  padding: 14px 15px;
+  border: 1px solid #e2e8f5;
+  border-radius: 10px;
+  background: #fff;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.reco-card:hover, .reco-card:focus-visible {
+  border-color: var(--accent, #2257e0);
+  box-shadow: 0 2px 10px rgba(34, 87, 224, .10);
+}
+.reco-kind {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: .6875rem;
+  font-weight: 700;
+  letter-spacing: .01em;
+}
+.reco-guide .reco-kind { background: #eef2ff; color: #2b3fa8; }
+.reco-calc .reco-kind { background: #eaf6ef; color: #1f7a4d; }
+.reco-card strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: .9375rem;
+  line-height: 1.45;
+  color: #16203a;
+}
+.reco-desc {
+  display: block;
+  font-size: .8125rem;
+  line-height: 1.62;
+  color: #5a6478;
+}
+.reco-more {
+  margin: 0 0 18px;
+  font-size: .8125rem;
+  line-height: 1.7;
+  color: #5a6478;
+}
+.reco-more a { color: #2b57c8; }
+@media (max-width: 560px) {
+  .reco-grid { grid-template-columns: 1fr; gap: 10px; }
+  .reco-card { padding: 12px 13px; }
+}
