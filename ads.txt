@@ -9,4 +9,4 @@
 #
 # 주의: PUB_ID 가 비어 있는 동안에는 게시자 ID 줄을 만들지 않습니다(잘못된 ID 배포 방지).
 
-# google.com, pub-<게시자 ID>, DIRECT, f08c47fec0942fa0   ← PUB_ID 설정 시 자동 생성
+google.com, pub-2299670963897924, DIRECT, f08c47fec0942fa0
