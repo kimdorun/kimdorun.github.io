@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K3FJG9YZ3G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-K3FJG9YZ3G');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부동산 중개수수료 계산기 | 매매·임대차 상한요율 표로 계산</title>
+<meta name="description" content="2026년 기준 주택 매매·임대차 상한요율표로 중개수수료를 계산합니다. 5억 매매 0.4%, 전세 3억 0.3%, 한도액(25만·80만·20만·30만)과 부가세까지 한 번에 확인하세요.">
+<meta name="keywords" content="중개수수료 계산기, 부동산 복비, 중개보수 요율표, 매매 중개수수료, 전세 중개수수료, 월세 복비, 상한요율 한도액, 중개수수료 부가세">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://kimdorun.github.io/broker-fee.html">
+<link rel="alternate" type="application/rss+xml" title="생활금융 계산기 허브 RSS" href="https://kimdorun.github.io/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="부동산 중개수수료 계산기 — 매매·임대차 상한요율">
+<meta property="og:description" content="5억원 매매는 0.4%로 200만원, 전세 3억원은 0.3%로 90만원. 월세는 보증금 + 월세×100으로 거래금액을 잡습니다.">
+<meta property="og:url" content="https://kimdorun.github.io/broker-fee.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://kimdorun.github.io/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="직장인·1인가구 생활금융 계산기 — 최저시급·실수령액·퇴직금·연말정산·대출 DSR 2026 기준">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kimdorun.github.io/og-card.png">
+<meta name="twitter:image:alt" content="직장인·1인가구 생활금융 계산기 — 최저시급·실수령액·퇴직금·연말정산·대출 DSR 2026 기준">
+<meta name="theme-color" content="#2257e0">
+<meta name="google-adsense-account" content="ca-pub-2299670963897924">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon-180.png">
+<link rel="stylesheet" href="assets/style.css?v=6.5.9">
+<!-- ADSENSE: 게시자 ID 배선 완료(ca-pub-2299670963897924) — 소유권 확인용. 광고 스크립트 로드는 ADS_LIVE=true 이후 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "부동산 중개수수료 계산기",
+  "url": "https://kimdorun.github.io/broker-fee.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko-KR",
+  "description": "주택 매매·임대차 상한요율표로 중개수수료와 한도액, 부가세를 계산하는 무료 도구.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "isAccessibleForFree": true
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://kimdorun.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "중개수수료",
+      "item": "https://kimdorun.github.io/broker-fee.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "중개수수료는 얼마가 상한인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "거래금액 구간마다 상한요율이 정해져 있습니다. 매매는 2억원 이상 9억원 미만 0.4%, 9억원 이상 12억원 미만 0.5%, 15억원 이상 0.7%이고, 임대차는 1억원 이상 6억원 미만 0.3%, 6억원 이상 12억원 미만 0.4%, 15억원 이상 0.6%입니다. 5천만원 미만은 매매 0.6%(한도 25만원), 임대차 0.5%(한도 20만원)입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "월세 계약의 거래금액은 어떻게 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "보증금에 월세의 100배를 더합니다. 보증금 1억원에 월세 50만원이면 거래금액은 1억 5,000만원이 되고, 이 금액의 0.3%인 45만원이 상한입니다. 월세가 없는 전세는 보증금 전액이 거래금액입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "부가세는 따로 내야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "중개사가 일반과세자라면 중개보수에 부가세 10%가 붙습니다. 상한요율은 부가세를 제외한 금액 기준이므로, 5억원 매매의 경우 200만원에 부가세 20만원을 더해 220만원을 냅니다. 간이과세자나 면세사업자라면 부가세가 없습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "상한요율보다 비싸게 청구하면 어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "상한요율을 넘는 중개보수는 초과분의 반환을 요구할 수 있습니다. 상한요율은 조례에 정해진 최댓값이고, 실제 금액은 협의로 정하되 상한을 넘을 수 없습니다. 계약서에 적힌 중개보수와 이 계산 결과를 비교해 두세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "지역마다 요율이 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "상한요율은 시·도 조례로 정하되, 대부분 2021년 10월 개정된 표준표를 그대로 따릅니다. 다만 일부 지자체는 구간이나 요율을 조정하기 때문에, 계약 지역 조례를 확인하는 것이 정확합니다. 이 계산기는 전국 공통 표준표를 기준으로 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "한도액이 있는 구간은 어디인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "5천만원 미만 구간에만 한도가 있습니다. 매매는 25만원, 임대차는 20만원입니다. 5천만원 이상 2억원 미만 매매는 한도 80만원, 5천만원 이상 1억원 미만 임대차는 한도 30만원이 적용됩니다. 한도가 있는 구간에서는 요율로 계산한 금액이 한도를 넘으면 한도액만 냅니다."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">₩</span>
+      <span class="brand-text">생활금융 계산기<small>LIFE FINANCE CALC</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">메뉴</button>
+    <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+      <a href="salary.html">실수령액</a>
+      <a href="wage.html">시급·주휴</a>
+      <a href="severance.html">퇴직금·실업급여</a>
+      <a href="housing.html">전세·월세</a>
+      <a href="jeonse-conversion.html">전월세 전환</a>
+      <a href="broker-fee.html">중개수수료</a>
+      <a href="living.html">난방비·정산</a>
+      <a href="yearend-tax.html">연말정산</a>
+      <a href="health-insurance.html">건강보험</a>
+      <a href="loan.html">대출·DSR</a>
+      <a href="about.html">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <ol class="breadcrumb">
+        <li><a href="index.html">홈</a></li>
+        <li>중개수수료</li>
+      </ol>
+      <span class="eyebrow">2021년 10월 개정 요율표</span>
+      <h1>부동산 중개수수료 계산기</h1>
+      <p class="lede">5억원짜리 집을 사면 복비는 200만원, 전세 3억원이면 90만원입니다. 거래금액 구간별 상한요율과
+      한도액, 부가세까지 넣어 실제로 낼 금액을 계산합니다. 월세는 보증금에 월세의 100배를 더해 거래금액을 잡습니다.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="fee-title">
+    <div class="wrap">
+      <div class="calc-shell">
+        <form class="card calc-panel" id="fee-form" novalidate>
+          <h2 id="fee-title"><span class="step" aria-hidden="true">1</span> 거래 조건</h2>
+          <div class="field">
+            <label for="bf-kind">거래 유형</label>
+            <div class="select-wrap">
+              <select id="bf-kind">
+                <option value="sale" selected>매매·교환</option>
+                <option value="lease">임대차(전세·월세)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="bf-price" data-label-for="price">매매가격</label>
+            <div class="input-wrap">
+              <input type="text" id="bf-price" data-money inputmode="numeric" value="500,000,000" autocomplete="off">
+              <span class="unit">원</span>
+            </div>
+            <span class="hint">임대차는 보증금을 넣습니다</span>
+          </div>
+          <div class="field">
+            <label for="bf-rent">월세</label>
+            <div class="input-wrap">
+              <input type="text" id="bf-rent" data-money inputmode="numeric" value="0" autocomplete="off" disabled>
+              <span class="unit">원 / 월</span>
+            </div>
+            <span class="hint" id="bf-rent-hint">매매에서는 쓰지 않습니다. 임대차에서 월세가 있으면 입력하세요(거래금액 = 보증금 + 월세 × 100).</span>
+          </div>
+          <div class="field">
+            <label for="bf-vat">부가세</label>
+            <div class="select-wrap">
+              <select id="bf-vat">
+                <option value="yes" selected>포함 (일반과세자)</option>
+                <option value="no">없음 (간이·면세)</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn btn-block" type="submit">중개수수료 계산하기</button>
+        </form>
+
+        <div class="card result-panel" id="fee-result" aria-live="polite">
+          <p class="result-label" data-out="feeHeadline">상한 중개수수료</p>
+          <div class="result-hero">
+            <strong class="amount" data-out="feeTotal">-</strong>
+            <span class="sub" data-out="feeSub">공급가 -</span>
+          </div>
+          <span class="visually-hidden" data-live role="status"></span>
+          <table class="breakdown">
+            <caption>계산 내역</caption>
+            <tbody>
+              <tr><th scope="row">거래금액</th><td data-out="feeAmount">-</td></tr>
+              <tr><th scope="row">적용 구간</th><td data-out="feeBand">-</td></tr>
+              <tr><th scope="row">상한요율</th><td data-out="feeRate">-</td></tr>
+              <tr><th scope="row">요율 적용액</th><td data-out="feeRaw">-</td></tr>
+              <tr><th scope="row">부가세</th><td data-out="feeVat">-</td></tr>
+              <tr class="total"><th scope="row">합계</th><td data-out="feeGrand">-</td></tr>
+            </tbody>
+          </table>
+          <div class="stat-row">
+            <div class="stat"><span class="k">한도액</span><span class="v" data-out="feeCap">-</span></div>
+            <div class="stat"><span class="k">한도 적용</span><span class="v" data-out="feeCapApplied">-</span></div>
+            <div class="stat"><span class="k">0.1%p 낮출 때</span><span class="v" data-out="feeNegotiated">-</span></div>
+            <div class="stat"><span class="k">거래금액 대비</span><span class="v" data-out="feeRatio">-</span></div>
+          </div>
+          <div class="notice info" data-out="feeNotice">상한요율은 최댓값입니다. 실제 중개보수는 이보다 낮게 협의할 수 있고, 상한을 넘겨 청구하면 초과분을 돌려받을 수 있습니다.</div>
+        </div>
+      </div>
+      <p class="ev-jump"><a href="#evidence">계산 근거 보기</a> — 요율표·출처를 한눈에</p>
+      <div class="ad-slot" aria-hidden="true">광고 영역 (AdSense 승인 후 표시)</div>
+    </div>
+  </section>
+
+  <section class="content">
+    <div class="wrap wrap-narrow">
+      <article class="card card-pad">
+        <h2>이 계산기로 안 되는 것</h2>
+        <p class="calc-scope">이 계산기는 <strong>주택 중개보수 상한액</strong>만 계산합니다. 상가·오피스텔(주거용이 아닌 경우)·토지의 요율은 표가 다르고, 법무사 비용·취득세·이사비는 포함되지 않습니다. 이사 전체 비용의 순서는 <a href="guide-move-cost-2026.html">이사 비용 총정리</a>를 보세요.</p>
+
+        <section class="ev" id="evidence" aria-labelledby="ev-title">
+          <h2 id="ev-title">이 계산기의 근거 — 2026년 12월 기준</h2>
+          <p class="ev-lede">어떤 요율표로 계산했는지 먼저 밝혀 둡니다. 같은 내용을 아래 본문에서 표와 예시로 더 자세히 설명합니다.</p>
+          <table class="ev-summary">
+            <caption>한눈에 보기 — 2026년 12월 8일 확인</caption>
+            <tbody>
+              <tr><th scope="row">계산 공식</th><td>중개보수 = min(거래금액 × 상한요율, 구간 한도액) · 합계 = 중개보수 + 부가세 10%</td></tr>
+              <tr><th scope="row">거래금액</th><td>매매는 매매가격, 임대차는 보증금 + (월세 × 100)</td></tr>
+              <tr><th scope="row">예시 결과</th><td>매매 5억원 → 200만원(+부가세 20만원) · 전세 3억원 → 90만원(+9만원)</td></tr>
+              <tr><th scope="row">출처</th><td>「주택 중개보수 요율 개편」(2021-10-19 시행) · 공인중개사법 시행규칙 · 지자체 조례</td></tr>
+              <tr><th scope="row">기준일</th><td>2026-12-08</td></tr>
+            </tbody>
+          </table>
+          <ol class="ev-list">
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">①</span>
+              <div class="ev-body">
+                <h3>계산 공식</h3>
+                <p>중개보수 = min(거래금액 × 상한요율, 구간 한도액) · 임대차 거래금액 = 보증금 + (월세 × 100) · 합계 = 중개보수 + (중개보수 × 10%: 일반과세자).</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">②</span>
+              <div class="ev-body">
+                <h3>적용 요율·기준 (2026년)</h3>
+                <p>2021년 10월 19일 시행된 개정 요율표가 현재까지 유지되고 있습니다. 매매는 6구간(0.4~0.7%), 임대차는 6구간(0.3~0.6%)이고, 5천만원 미만 구간에만 한도액(매매 25만원·임대차 20만원)이 붙습니다.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">③</span>
+              <div class="ev-body">
+                <h3>계산 예시</h3>
+                <p>매매 5억원 → 2억~9억 구간 0.4% = <strong>200만원</strong>(부가세 포함 220만원). 전세 3억원 → 1억~6억 구간 0.3% = <strong>90만원</strong>(부가세 포함 99만원). 보증금 1억원·월세 50만원 → 거래금액 1억 5,000만원 × 0.3% = 45만원.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">④</span>
+              <div class="ev-body">
+                <h3>공식 출처</h3>
+                <p>공인중개사법 시행규칙 별표(중개보수 요율) · 국토교통부 「주택 중개보수 요율 개편」 보도자료(2021-10) · 서울시 및 각 시·도 중개보수 조례. 확인: <a href="https://www.molit.go.kr/" rel="noopener nofollow" target="_blank">국토교통부</a>, <a href="https://www.kab.co.kr/" rel="noopener nofollow" target="_blank">한국공인중개사협회</a>.</p>
+              </div>
+            </li>
+            <li class="ev-item">
+              <span class="ev-num" aria-hidden="true">⑤</span>
+              <div class="ev-body">
+                <h3>기준일·최종 확인</h3>
+                <p>2026년 12월 8일 확인. 요율표가 개정되면 이 계산기도 함께 고쳐야 하므로, 계약 전에 계약 지역 조례와 중개사무소에 게시된 요율표를 한 번 더 확인하세요.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <h2>상한요율표 — 매매와 임대차</h2>
+        <p>중개보수는 <strong>거래금액 × 상한요율</strong>로 계산하고, 5천만원 미만 구간에는 한도액이 붙습니다. 요율은 협의로 낮출 수 있지만 상한을 넘길 수는 없습니다.</p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption>주택 매매·교환 상한요율</caption>
+            <thead>
+              <tr><th scope="col">거래금액</th><th scope="col" class="num">상한요율</th><th scope="col" class="num">한도액</th><th scope="col" class="num">예시</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>5천만원 미만</td><td class="num">0.6%</td><td class="num">25만원</td><td class="num">4,000만원 → 24만원</td></tr>
+              <tr><td>5천만원 이상 ~ 2억원 미만</td><td class="num">0.5%</td><td class="num">80만원</td><td class="num">1억 5,000만원 → 75만원</td></tr>
+              <tr><td>2억원 이상 ~ 9억원 미만</td><td class="num">0.4%</td><td class="num">-</td><td class="num">5억원 → 200만원</td></tr>
+              <tr><td>9억원 이상 ~ 12억원 미만</td><td class="num">0.5%</td><td class="num">-</td><td class="num">10억원 → 500만원</td></tr>
+              <tr><td>12억원 이상 ~ 15억원 미만</td><td class="num">0.6%</td><td class="num">-</td><td class="num">13억원 → 780만원</td></tr>
+              <tr><td>15억원 이상</td><td class="num">0.7%</td><td class="num">-</td><td class="num">16억원 → 1,120만원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption>주택 임대차(전세·월세) 상한요율</caption>
+            <thead>
+              <tr><th scope="col">거래금액</th><th scope="col" class="num">상한요율</th><th scope="col" class="num">한도액</th><th scope="col" class="num">예시</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>5천만원 미만</td><td class="num">0.5%</td><td class="num">20만원</td><td class="num">4,000만원 → 20만원</td></tr>
+              <tr><td>5천만원 이상 ~ 1억원 미만</td><td class="num">0.4%</td><td class="num">30만원</td><td class="num">8,000만원 → 30만원</td></tr>
+              <tr><td>1억원 이상 ~ 6억원 미만</td><td class="num">0.3%</td><td class="num">-</td><td class="num">전세 3억원 → 90만원</td></tr>
+              <tr><td>6억원 이상 ~ 12억원 미만</td><td class="num">0.4%</td><td class="num">-</td><td class="num">7억원 → 280만원</td></tr>
+              <tr><td>12억원 이상 ~ 15억원 미만</td><td class="num">0.5%</td><td class="num">-</td><td class="num">13억원 → 650만원</td></tr>
+              <tr><td>15억원 이상</td><td class="num">0.6%</td><td class="num">-</td><td class="num">16억원 → 960만원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>표에서 눈여겨볼 곳은 5천만원 미만과 5천만원~1억원 구간입니다. 4,000만원 임대차는 요율로 계산하면 20만원이라 한도와 같지만, 8,000만원 임대차는 요율로 32만원이 나와도 한도 30만원만 냅니다. 요율이 낮아 보여도 한도액이 더 낮게 묶는 구간이 있다는 뜻이므로, 소액 거래일수록 한도를 함께 확인해야 합니다.</p>
+
+        <h2>월세 계약 — 거래금액은 보증금 + 월세×100</h2>
+        <p>월세가 섞인 계약은 보증금만으로 거래금액을 잡지 않습니다. <strong>보증금 + (월세 × 100)</strong>으로 환산한 금액이 기준입니다. 보증금 1억원에 월세 50만원이면 1억원 + 5,000만원 = 1억 5,000만원이 되고, 1억~6억 구간 0.3%를 적용해 45만원이 상한입니다.</p>
+        <p>같은 집을 전세로 계약하면 보증금 2억 5,000만원 안팎이 되고 0.3%로 75만원입니다. 월세 계약이 계산상 더 싸 보이는 이유는 환산 거래금액이 실제 집값보다 낮게 잡히기 때문이며, 실제 부담은 월세 총액까지 더해 판단해야 합니다.</p>
+
+        <h2>부가세와 협의, 두 가지만 확인하면 끝</h2>
+        <ul>
+          <li><strong>부가세</strong> — 중개사가 일반과세자면 중개보수에 10%가 붙습니다. 상한요율은 부가세 제외 금액 기준이므로, 5억원 매매는 200만원 + 20만원 = 220만원입니다. 간이과세자·면세사업자는 부가세가 없으므로 사무소에 과세 유형을 물어보세요.</li>
+          <li><strong>협의</strong> — 상한요율은 최댓값입니다. 거래가 어렵거나 서비스 범위가 좁으면 낮게 협의할 수 있고, 계약서에 적힌 금액이 실제 지급액이 됩니다. 상한을 넘겨 청구하면 초과분 반환을 요구할 수 있습니다.</li>
+        </ul>
+        <p>중개보수는 보통 잔금일에 지급하고, 계약서에 지급 시기와 금액을 함께 적습니다. 이사 날짜가 급해 계약을 서두르면 협의할 여지가 줄어드니, 집을 정하기 전에 요율 구간을 미리 계산해 두면 협상이 쉬워집니다.</p>
+
+        <h2>자주 묻는 질문</h2>
+        <div class="faq">
+          <details open>
+            <summary>중개수수료는 얼마가 상한인가요?</summary>
+            <div class="faq-body">
+              <p>거래금액 구간마다 상한요율이 정해져 있습니다. 매매는 2억원 이상 9억원 미만 0.4%, 9억원 이상 12억원 미만 0.5%, 15억원 이상 0.7%이고, 임대차는 1억원 이상 6억원 미만 0.3%, 6억원 이상 12억원 미만 0.4%, 15억원 이상 0.6%입니다. 5천만원 미만은 매매 0.6%(한도 25만원), 임대차 0.5%(한도 20만원)입니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>월세 계약의 거래금액은 어떻게 계산하나요?</summary>
+            <div class="faq-body">
+              <p>보증금에 월세의 100배를 더합니다. 보증금 1억원에 월세 50만원이면 거래금액은 1억 5,000만원이 되고, 이 금액의 0.3%인 45만원이 상한입니다. 월세가 없는 전세는 보증금 전액이 거래금액입니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>부가세는 따로 내야 하나요?</summary>
+            <div class="faq-body">
+              <p>중개사가 일반과세자라면 중개보수에 부가세 10%가 붙습니다. 상한요율은 부가세를 제외한 금액 기준이므로, 5억원 매매의 경우 200만원에 부가세 20만원을 더해 220만원을 냅니다. 간이과세자나 면세사업자라면 부가세가 없습니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>상한요율보다 비싸게 청구하면 어떻게 하나요?</summary>
+            <div class="faq-body">
+              <p>상한요율을 넘는 중개보수는 초과분의 반환을 요구할 수 있습니다. 상한요율은 조례에 정해진 최댓값이고, 실제 금액은 협의로 정하되 상한을 넘을 수 없습니다. 계약서에 적힌 중개보수와 이 계산 결과를 비교해 두세요.</p>
+            </div>
+          </details>
+          <details>
+            <summary>지역마다 요율이 다른가요?</summary>
+            <div class="faq-body">
+              <p>상한요율은 시·도 조례로 정하되, 대부분 2021년 10월 개정된 표준표를 그대로 따릅니다. 다만 일부 지자체는 구간이나 요율을 조정하기 때문에, 계약 지역 조례를 확인하는 것이 정확합니다. 이 계산기는 전국 공통 표준표를 기준으로 합니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>한도액이 있는 구간은 어디인가요?</summary>
+            <div class="faq-body">
+              <p>5천만원 미만 구간에만 한도가 있습니다. 매매는 25만원, 임대차는 20만원입니다. 5천만원 이상 2억원 미만 매매는 한도 80만원, 5천만원 이상 1억원 미만 임대차는 한도 30만원이 적용됩니다. 한도가 있는 구간에서는 요율로 계산한 금액이 한도를 넘으면 한도액만 냅니다.</p>
+            </div>
+          </details>
+        </div>
+
+        <h2>더 깊이 읽기</h2>
+        <div class="calc-cta">
+          <p><strong>2026 이사 비용 총정리</strong><br>중개수수료, 전월세 전환율, 보증금 반환까지 이사 전에 순서대로 확인할 항목을 정리했습니다.</p>
+          <a class="btn" href="guide-move-cost-2026.html">가이드 읽기</a>
+        </div>
+        <h2 id="related-title">관련 가이드·계산기</h2>
+        <div class="reco-grid">
+          <a class="reco-card reco-calc" href="jeonse-conversion.html">
+            <span class="reco-kind">계산기</span>
+            <strong>전월세 전환율</strong>
+            <span class="reco-desc">보증금을 줄이고 월세로 바꿀 때 드는 돈을 상한 5.25%로 계산합니다.</span>
+          </a>
+          <a class="reco-card reco-calc" href="housing.html">
+            <span class="reco-kind">계산기</span>
+            <strong>전세 vs 월세 총비용</strong>
+            <span class="reco-desc">중개수수료를 붙이기 전에 두 조건의 24개월 총비용을 비교합니다.</span>
+          </a>
+          <a class="reco-card reco-guide" href="guide-move-cost-2026.html">
+            <span class="reco-kind">가이드</span>
+            <strong>이사 비용 총정리</strong>
+            <span class="reco-desc">복비·전환 비용·보증금 반환을 계약 순서대로 정리했습니다.</span>
+          </a>
+          <a class="reco-card reco-guide" href="guide-jeonse-vs-wolse.html">
+            <span class="reco-kind">가이드</span>
+            <strong>전세가 유리할까, 월세가 유리할까</strong>
+            <span class="reco-desc">보증금을 지키는 등기부등본·확정일자·반환보증 체크리스트.</span>
+          </a>
+          <a class="reco-card reco-calc" href="salary.html">
+            <span class="reco-kind">계산기</span>
+            <strong>월급 실수령액</strong>
+            <span class="reco-desc">이사 뒤 감당할 수 있는 월세·복비 상한을 소득 기준으로 확인합니다.</span>
+          </a>
+        </div>
+        <p class="reco-more">전체 보기 — <a href="living.html">관리비·난방비</a> · <a href="loan.html">대출 이자·DSR</a> · <a href="index.html">전체 계산기 보기</a></p>
+
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">₩</span> 생활금융 계산기 허브</div>
+        <p>직장인과 1인가구가 매일 마주치는 돈 계산을 2026년 기준 요율로 정리했습니다.
+        모든 계산은 이용자의 브라우저에서만 이루어지며 참고용입니다.</p>
+      </div>
+      <div>
+        <h3>계산기</h3>
+        <ul>
+          <li><a href="salary.html">연봉·월급 실수령액</a></li>
+          <li><a href="wage.html">시급·주휴수당</a></li>
+          <li><a href="severance.html">퇴직금·실업급여</a></li>
+          <li><a href="housing.html">전세 vs 월세·대출이자</a></li>
+          <li><a href="jeonse-conversion.html">전월세 전환율</a></li>
+          <li><a href="broker-fee.html">중개수수료</a></li>
+          <li><a href="living.html">난방비·1/N 정산</a></li>
+          <li><a href="yearend-tax.html">연말정산 미리보기</a></li>
+          <li><a href="health-insurance.html">건강보험료·피부양자</a></li>
+          <li><a href="loan.html">대출·스트레스 DSR</a></li>
+          <li><a href="hwpx-check.html">HWPX 서식 점검(부가 도구)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>사이트</h3>
+        <ul>
+          <li><a href="guide-salary-2026.html">가이드: 월급 명세서 해부</a></li>
+          <li><a href="guide-weekly-holiday-2026.html">가이드: 최저시급·주휴수당·3.3%</a></li>
+          <li><a href="guide-severance-unemployment.html">가이드: 퇴직금·실업급여</a></li>
+          <li><a href="guide-jeonse-vs-wolse.html">가이드: 전세 vs 월세</a></li>
+          <li><a href="guide-move-cost-2026.html">가이드: 이사 비용 총정리</a></li>
+          <li><a href="guide-yearend-tax-2026.html">가이드: 월세 세액공제 108만원</a></li>
+          <li><a href="guide-loan-dsr-2026.html">가이드: 스트레스 DSR·상환방식·대환</a></li>
+          <li><a href="guide-health-insurance-2026.html">가이드: 건강보험료·피부양자</a></li>
+          <li><a href="guide-pension-savings-irp-2026.html">가이드: 연금저축·IRP 세액공제</a></li>
+          <li><a href="guide-yearend-refund-2027.html">가이드: 연말정산 환급금 일정</a></li>
+          <li><a href="about.html">사이트 소개</a></li>
+          <li><a href="contact.html">문의·피드백</a></li>
+          <li><a href="privacy.html">개인정보처리방침</a></li>
+          <li><a href="terms.html">이용약관</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> 생활금융 계산기 허브 · 운영 도은 컴퍼니(Doeun Company)</span>
+      <span>본 사이트는 참고용 시뮬레이터입니다. 운영자는 세무사·노무사 등 전문 자격을 보유하지 않으며, 계산 결과는 법적·세무적 효력이 없습니다.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/broker-fee-core.js?v=6.5.9" defer></script>
+<script src="assets/common.js?v=6.5.9" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+(function () {
+  'use strict';
+
+  var Core = window.BrokerFeeCore;
+
+  function put(panel, key, value) {
+    var el = panel.querySelector('[data-out="' + key + '"]');
+    if (el) el.textContent = value;
+  }
+
+  var feePanel = document.getElementById('fee-result');
+  var kindEl = document.getElementById('bf-kind');
+  var rentEl = document.getElementById('bf-rent');
+  var priceLabel = document.querySelector('[data-label-for="price"]');
+
+  function syncKind() {
+    var isLease = kindEl.value === 'lease';
+    rentEl.disabled = !isLease;
+    priceLabel.textContent = isLease ? '보증금' : '매매가격';
+  }
+
+  function calcFee() {
+    var res = Core.calc({
+      kind: kindEl.value,
+      price: UI.inputValue(document.getElementById('bf-price')),
+      monthlyRent: UI.inputValue(rentEl),
+      withVat: document.getElementById('bf-vat').value === 'yes'
+    });
+
+    put(feePanel, 'feeHeadline', res.kindLabel + ' 상한 중개수수료');
+    put(feePanel, 'feeTotal', UI.won(res.total));
+    put(feePanel, 'feeSub', '공급가 ' + UI.won(res.fee) + (res.withVat ? ' + 부가세 ' + UI.won(res.vat) : ' (부가세 없음)'));
+    put(feePanel, 'feeAmount', UI.won(res.amount));
+    put(feePanel, 'feeBand', res.bandLabel);
+    put(feePanel, 'feeRate', UI.percent(res.ratePct, 1));
+    put(feePanel, 'feeRaw', UI.won(res.rateAmount));
+    put(feePanel, 'feeVat', res.withVat ? UI.won(res.vat) : '없음');
+    put(feePanel, 'feeGrand', UI.won(res.total));
+    put(feePanel, 'feeCap', res.cap === null ? '없음' : UI.won(res.cap));
+    put(feePanel, 'feeCapApplied', res.capApplied ? '적용됨' : '해당 없음');
+    put(feePanel, 'feeNegotiated', UI.won(res.negotiatedFee));
+    put(feePanel, 'feeRatio', res.amount > 0 ? UI.percent(res.total / res.amount * 100, 2) : '-');
+
+    var notice = feePanel.querySelector('[data-out="feeNotice"]');
+    if (res.capApplied) {
+      notice.className = 'notice good';
+      notice.textContent = '요율로 계산하면 ' + UI.won(res.rateAmount) + '이지만 이 구간의 한도액 ' +
+        UI.won(res.cap) + '이 적용됩니다. 한도가 있는 구간은 요율보다 한도가 낮을 때 한도만 냅니다.';
+    } else {
+      notice.className = 'notice info';
+      notice.textContent = '상한요율 ' + UI.percent(res.ratePct, 1) + '은 최댓값입니다. 협의로 낮출 수 있고, 상한을 넘겨 청구하면 초과분을 돌려받을 수 있습니다.';
+    }
+  }
+
+  function bind() {
+    var form = document.getElementById('fee-form');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      calcFee();
+      UI.showResult(feePanel, true);
+    });
+    form.addEventListener('input', function () {
+      clearTimeout(form._t);
+      form._t = setTimeout(calcFee, 160);
+    });
+    form.addEventListener('change', function () {
+      syncKind();
+      calcFee();
+    });
+  }
+
+  syncKind();
+  bind();
+  if (Core) calcFee();
+})();
+});
+</script>
+</body>
+</html>
