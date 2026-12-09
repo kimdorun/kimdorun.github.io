@@ -2,7 +2,7 @@
 # 배포 도메인: https://kimdorun.github.io
 #
 # [사용 방법]
-# 1. Google AdSense 승인 후 sites/build_v659.py 상단의 PUB_ID 를 "pub-..." 형태로 채웁니다.
+# 1. Google AdSense 승인 후 sites/build_v660.py 상단의 PUB_ID 를 "pub-..." 형태로 채웁니다.
 # 2. 스크립트를 다시 실행하면 아래 게시자 ID 줄이 자동으로 활성화됩니다(수동 편집 불필요).
 # 3. 파일명은 ads.txt, 위치는 사이트 루트(https://kimdorun.github.io/ads.txt)여야 합니다.
 # 4. 변경 후 https://kimdorun.github.io/ads.txt 에서 반영 여부를 확인합니다.

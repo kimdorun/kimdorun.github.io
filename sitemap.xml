@@ -16,6 +16,7 @@
   · v6.5.3(2026-12-02): 홈 12월 결산 시즌 밴드·yearend-tax 가이드 내부링크 추가·living 관리비 고지서 섹션 보강·privacy Google Analytics 조항 신설·about 문구 정정 및 Organization 구조화 데이터·common.js GA4 이벤트 브리지. 수정된 5개 URL(index·living·yearend-tax·about·privacy)만 lastmod 갱신.
   · v6.5.4(2026-12-03): 애드센스 승인 대비 — 계산기 9개 페이지에 근거 5종 블록(공식·요율·예시·출처·기준일) 추가, 전 페이지 푸터에 운영 주체·전문 자격 없음·면책 고지, about·terms 면책 보강, blogboost 3개 URL 제거 및 noindex 처리(주제 이탈 상업 페이지). 페이지 내용이 전부 바뀌어 남은 20개 URL lastmod 갱신.
   · v6.5.5(2026-12-04): 내부 교차 링크 10건·근거 요약표 5행·도해 3장·캐시버스팅(?v=6.5.5)·meta description 3건 축약, 「2026 건강보험료·피부양자」 가이드 추가 → 21 URL. 기존 20개 URL lastmod를 실제 배포일 2026-12-04로 정정.
+  · v6.6.0(2026-12-10): 자동차세(배기량 세율·차령 경감·지방교육세·1월 연납)와 예·적금 이자(단리·월복리·이자소득세 15.4%) 계산기 2종, 「자동차 유지비 총정리」 가이드 1편 추가(25→28 URL). 색인 대상 28개 URL 전부 lastmod 2026-12-10, 캐시버스팅 ?v=6.6.0.
   · v6.5.9(2026-12-08): 전월세 전환율(보증금↔월세·법정 상한 5.25%)·중개수수료(2021.10 상한요율표) 계산기 2종과 「이사 비용 총정리」 가이드 1편 추가(22→25 URL), 전 페이지 RSS 자동 발견 링크, 캐시버스팅 ?v=6.5.9. 색인 대상 25개 URL 전부 lastmod 2026-12-08.
   · v6.5.8(2026-12-07): 최신 가이드 3편(연금저축·IRP 900만원 / 연말정산 환급금 2월 / 2026 건강보험료·피부양자)과 계산기 사이의 양방향 문맥 내부 링크를 「관련 가이드·계산기」 추천 카드로 승격(계산기 8·가이드 9 = 17페이지), 기존 링크 손실 0. 홈 title·description 검색 의도 정리, 캐시버스팅 ?v=6.5.8. 색인 대상 22개 URL 전부 lastmod 2026-12-07.
   · v6.5.7(2026-12-06): about에 「숫자를 검증하는 5단계」 공개, 계산기↔가이드 9쌍의 검색 의도 분리(역할 문단·제목·설명·앵커), hwpx-check.html을 noindex,follow로 전환하며 사이트맵에서 제외(23→22 URL), AdSense 게시자 ID 배선(PUB_ID·ADS_LIVE), IndexNow 키 파일 추가, 캐시버스팅 ?v=6.5.7. 색인 대상 22개 URL 전부 lastmod 2026-12-06.
@@ -24,151 +25,169 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kimdorun.github.io/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/salary.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/wage.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/severance.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/housing.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/jeonse-conversion.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/broker-fee.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://kimdorun.github.io/car-tax.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://kimdorun.github.io/savings-interest.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/living.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/yearend-tax.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/health-insurance.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/loan.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/guide-salary-2026.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/guide-weekly-holiday-2026.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/guide-severance-unemployment.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/guide-jeonse-vs-wolse.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/guide-move-cost-2026.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kimdorun.github.io/guide-car-cost-2027.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/guide-yearend-tax-2026.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/guide-loan-dsr-2026.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/guide-health-insurance-2026.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/guide-pension-savings-irp-2026.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/guide-yearend-refund-2027.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/about.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/contact.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/privacy.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://kimdorun.github.io/terms.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
